@@ -17,13 +17,17 @@ Column reorder:
 Only 2 API calls total regardless of game count.
 """
 
-import csv, json, time, urllib.request
+import csv, json, sys, time, urllib.request
 from pathlib import Path
+from stratz_picks import fetch_match_picks
 
 TOKEN    = Path(".env").read_text().split("=", 1)[1].strip()
 ENDPOINT = "https://api.stratz.com/graphql"
-CSV_PATH = Path("match_data.csv")
 DELAY    = 3.5
+
+# Accept --file path/to/csv  (default: match_data_tier2_pro.csv)
+_file_arg = next((sys.argv[i+1] for i, a in enumerate(sys.argv) if a == "--file" and i+1 < len(sys.argv)), None)
+CSV_PATH  = Path(_file_arg) if _file_arg else Path("match_data_tier2_pro.csv")
 
 
 def gql(query: str, variables: dict | None = None) -> dict | None:
@@ -62,6 +66,44 @@ for h in heroes_raw:
     name_to_id[h["shortName"].lower()]   = h["id"]
 
 print(f"  {len(heroes_raw)} heroes mapped")
+
+
+# ── 1.5. Backfill missing picks via Stratz ────────────────────────────────────
+
+print("Step 1.5: checking for rows with missing picks...")
+rows_raw = list(csv.DictReader(CSV_PATH.open(encoding="utf-8")))
+missing_pick_rows = [
+    r for r in rows_raw
+    if not any(r.get(f"radiant_pick_{i}", "").strip() for i in range(1, 6))
+]
+
+if missing_pick_rows:
+    print(f"  {len(missing_pick_rows)} rows missing picks — fetching from Stratz...")
+    by_id_for_backfill: dict[int, str] = {h["id"]: h["displayName"] for h in heroes_raw}
+    filled = 0
+    for row in missing_pick_rows:
+        mid = row["dota_match_id"]
+        result = fetch_match_picks(mid, TOKEN)
+        if result:
+            for i, name in enumerate(result["radiant"], 1):
+                row[f"radiant_pick_{i}"] = name
+            for i, name in enumerate(result["dire"], 1):
+                row[f"dire_pick_{i}"] = name
+            filled += 1
+            print(f"  [OK] match {mid}")
+        else:
+            print(f"  [FAIL] match {mid} — still no picks")
+    print(f"  Backfilled {filled}/{len(missing_pick_rows)} rows")
+
+    # Write the backfilled picks back to CSV immediately
+    existing_cols = list(rows_raw[0].keys()) if rows_raw else []
+    with CSV_PATH.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=existing_cols, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(rows_raw)
+    print(f"  Picks saved to {CSV_PATH}")
+else:
+    print("  No missing picks.")
 
 
 # ── 2. Pairwise synergy data for all heroes ───────────────────────────────────
@@ -137,7 +179,7 @@ def compute_synergy(r_names: list[str], d_names: list[str]) -> float | None:
 # ── 4. Apply to all rows ──────────────────────────────────────────────────────
 
 print("\nStep 3: computing synergy scores for all games...")
-rows = list(csv.DictReader(CSV_PATH.open(encoding="utf-8")))
+rows = rows_raw  # already loaded (and backfilled) above
 total = len(rows)
 null_count = 0
 

@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 """
 match_scrape.py
-Scrape Closed Qualifier draft data from dltv.org -> match_data.csv
+Scrape draft data from dltv.org into tier-labelled CSVs.
 
 One row per individual game:
   dltv_series_id, dota_match_id, region, team_radiant, team_dire,
   radiant_win, radiant_pick_1..5, dire_pick_1..5
 
 Usage:
+  Tier 2 (closed qualifiers):
     python match_scrape.py              # 3 test series from TI2026 Europe only
     python match_scrape.py --all        # all TI2026 regions
     python match_scrape.py --ewc        # all EWC2026 regions
-    python match_scrape.py --all --ewc  # both events
-    Add --append to skip series IDs already in match_data.csv
+    python match_scrape.py --all --ewc  # both → match_data_tier2_pro.csv
+    Add --append to skip series already in the output file
+
+  Tier 1 (main events, group stage + playoffs):
+    python match_scrape.py --tier1      # → match_data_tier1_pro.csv
 
 Requirements:
     pip install playwright
@@ -25,6 +29,10 @@ import re
 import sys
 from pathlib import Path
 from playwright.async_api import async_playwright, Page
+
+from stratz_picks import fetch_match_picks as _stratz_picks
+
+_STRATZ_TOKEN = (Path(__file__).parent / ".env").read_text().split("=", 1)[1].strip()
 
 # ---------------------------------------------------------------------------
 # Config
@@ -46,7 +54,16 @@ EWC2026_EVENTS: dict[str, str] = {
     "EWC2026 MESWA":          "https://dltv.org/events/esports-world-cup-2026/esports-world-cup-2026-meswa-closed-qualifier",
 }
 
-CSV_PATH = Path("match_data.csv")
+# Tier 1: main event pages (group stage + playoffs, no qualifiers)
+TIER1_EVENTS: dict[str, str] = {
+    "PGL Wallachia S8":  "https://dltv.org/events/pgl-wallachia-season-8",
+    "DreamLeague S29":   "https://dltv.org/events/dreamleague-season-29",
+    "BLAST Slam 7":      "https://dltv.org/events/blast-slam-7",
+}
+
+TIER2_CSV = Path("match_data_tier2_pro.csv")
+TIER1_CSV = Path("match_data_tier1_pro.csv")
+CSV_PATH  = TIER2_CSV  # default (overridden by --tier1)
 CSV_COLUMNS = [
     "dltv_series_id", "dota_match_id", "region",
     "team_radiant", "team_dire", "radiant_win",
@@ -152,6 +169,19 @@ async def scrape_match_page(
         print(f"    WARNING: no games extracted — series may be live or TBD")
         return []
 
+    # Stratz fallback: fill picks for any game where DLTV returned empty heroes
+    for m in raw_maps:
+        if not any(p for p in m.get("radiantPicks", []) if p):
+            fallback = await asyncio.to_thread(
+                _stratz_picks, m["dotaMatchId"], _STRATZ_TOKEN
+            )
+            if fallback:
+                m["radiantPicks"] = fallback["radiant"]
+                m["direPicks"]    = fallback["dire"]
+                print(f"    [Stratz fallback] picks fetched for match {m['dotaMatchId']}")
+            else:
+                print(f"    [Stratz fallback] no picks found for match {m['dotaMatchId']}")
+
     rows: list[dict] = []
     for i, m in enumerate(raw_maps, 1):
         rp = (m["radiantPicks"] + [None] * 5)[:5]
@@ -181,12 +211,19 @@ async def scrape_match_page(
 # Entry point
 # ---------------------------------------------------------------------------
 
-async def main(scrape_all: bool = False, include_ewc: bool = False, append: bool = False) -> None:
+async def main(
+    scrape_all:  bool = False,
+    include_ewc: bool = False,
+    tier1:       bool = False,
+    append:      bool = False,
+) -> None:
+    out_path = TIER1_CSV if tier1 else TIER2_CSV
+
     # In append mode: load existing rows and remember which series are already done
     existing_rows: list[dict] = []
     seen_series: set[str] = set()
-    if append and CSV_PATH.exists():
-        existing_rows = list(csv.DictReader(CSV_PATH.open(encoding="utf-8")))
+    if append and out_path.exists():
+        existing_rows = list(csv.DictReader(out_path.open(encoding="utf-8")))
         seen_series   = {r["dltv_series_id"] for r in existing_rows}
         print(f"Append mode: {len(existing_rows)} existing rows, {len(seen_series)} series already scraped")
 
@@ -196,26 +233,29 @@ async def main(scrape_all: bool = False, include_ewc: bool = False, append: bool
         browser = await pw.chromium.launch(headless=True)
         page    = await browser.new_page()
 
-        # Build the event list based on flags
-        events: dict[str, str] = {}
-        if scrape_all or not include_ewc:
-            events.update(TI2026_EVENTS)
-        if include_ewc:
-            events.update(EWC2026_EVENTS)
+        if tier1:
+            events = dict(TIER1_EVENTS)
+        else:
+            events: dict[str, str] = {}
+            if scrape_all or not include_ewc:
+                events.update(TI2026_EVENTS)
+            if include_ewc:
+                events.update(EWC2026_EVENTS)
 
         regions = list(events.items())
-        if not scrape_all and not include_ewc:
+        test_mode = not scrape_all and not include_ewc and not tier1
+        if test_mode:
             regions = regions[:1]  # TI2026 Europe only in test mode
 
         games_total = 0
 
         for region, event_url in regions:
-            test_label = f" (test: first {TEST_SERIES_LIMIT} series)" if not scrape_all and not include_ewc else ""
+            test_label = f" (test: first {TEST_SERIES_LIMIT} series)" if test_mode else ""
             print(f"\n-- {region}{test_label}")
             urls = await get_match_urls(page, event_url)
             print(f"  {len(urls)} series found on event page")
 
-            if not scrape_all and not include_ewc:
+            if test_mode:
                 urls = urls[:TEST_SERIES_LIMIT]
 
             for sid, url in urls:
@@ -239,17 +279,18 @@ async def main(scrape_all: bool = False, include_ewc: bool = False, append: bool
     if existing_rows:
         extra_cols = [c for c in existing_rows[0].keys() if c not in CSV_COLUMNS]
 
-    with CSV_PATH.open("w", newline="", encoding="utf-8") as f:
+    with out_path.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=CSV_COLUMNS + extra_cols, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(all_rows)
 
-    print(f"\nDone. {len(new_rows)} new games added. Total: {len(all_rows)} games -> {CSV_PATH}")
+    print(f"\nDone. {len(new_rows)} new games added. Total: {len(all_rows)} games -> {out_path}")
 
 
 if __name__ == "__main__":
     asyncio.run(main(
         scrape_all  = "--all"    in sys.argv,
         include_ewc = "--ewc"    in sys.argv,
+        tier1       = "--tier1"  in sys.argv,
         append      = "--append" in sys.argv,
     ))

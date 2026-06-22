@@ -5,18 +5,23 @@ synergy_model.py
 Logistic regression: stratz_synergy_score → P(radiant_win)
 
 Fits a sigmoid curve to the data, reports cross-validated metrics,
-and saves the fitted model to synergy_model.pkl.
+and saves the fitted model alongside the CSV.
+
+Usage:
+    python synergy_model.py                                   # tier 2 default
+    python synergy_model.py --file match_data_tier1_pro.csv  # tier 1
 """
 
-import csv, pickle
+import csv, pickle, sys
 import numpy as np
 from pathlib import Path
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import StratifiedKFold, cross_val_score
-from sklearn.metrics import accuracy_score, log_loss, brier_score_loss
+from sklearn.metrics import log_loss, brier_score_loss
 
-CSV_PATH   = Path("match_data.csv")
-MODEL_PATH = Path("synergy_model.pkl")
+_file_arg  = next((sys.argv[i+1] for i, a in enumerate(sys.argv) if a == "--file" and i+1 < len(sys.argv)), None)
+CSV_PATH   = Path(_file_arg) if _file_arg else Path("match_data_tier2_pro.csv")
+MODEL_PATH = CSV_PATH.with_name(CSV_PATH.stem.replace("match_data", "synergy_model") + ".pkl")
 
 # ── Load data ─────────────────────────────────────────────────────────────────
 
