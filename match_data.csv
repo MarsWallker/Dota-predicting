@@ -1,0 +1,270 @@
+dltv_series_id,dota_match_id,region,team_radiant,team_dire,radiant_pick_1,radiant_pick_2,radiant_pick_3,radiant_pick_4,radiant_pick_5,dire_pick_1,dire_pick_2,dire_pick_3,dire_pick_4,dire_pick_5,stratz_synergy_score,radiant_win
+426992,8860337807,Europe,Team Spirit,VP.Prodigy,Terrorblade,Snapfire,Doom,Lion,Phoenix,Vengeful Spirit,Keeper of the Light,Largo,Rubick,Clockwerk,17.999,1
+426992,8860410652,Europe,Team Spirit,VP.Prodigy,Nature's Prophet,Zeus,Doom,Rubick,Clockwerk,Terrorblade,Beastmaster,Dawnbreaker,Techies,Disruptor,-3.291,1
+426993,8860479471,Europe,Team Bald,enjoy,Nature's Prophet,Ember Spirit,Axe,Lion,Phoenix,Doom,Storm Spirit,Dawnbreaker,Rubick,Enchantress,-16.597,0
+426993,8860553961,Europe,Team Bald,enjoy,Nature's Prophet,Zeus,Doom,Hoodwink,Bane,Drow Ranger,Storm Spirit,Centaur Warrunner,Dark Willow,Treant Protector,14.392,0
+426994,8860634747,Europe,Nigma Galaxy,Rune Eaters,Tiny,Viper,Underlord,Ringmaster,Phoenix,Terrorblade,Lina,Beastmaster,Snapfire,Clockwerk,18.203,1
+426994,8860726856,Europe,Rune Eaters,Nigma Galaxy,Windranger,Ember Spirit,Snapfire,Nature's Prophet,Hoodwink,Necrophos,Storm Spirit,Timbersaw,Lion,Phoenix,14.965,0
+426995,8860874416,Europe,Modus,Natus Vincere,Drow Ranger,Ember Spirit,Underlord,Rubick,Clockwerk,Lifestealer,Snapfire,Axe,Tusk,Techies,-8.802,0
+426995,8860968885,Europe,Modus,Natus Vincere,Shadow Fiend,Storm Spirit,Batrider,Earth Spirit,Bane,Drow Ranger,Ember Spirit,Axe,Techies,Clockwerk,-11.395,0
+426996,8861682683,Europe,Yellow Submarine,MOUZ,Clinkz,Largo,Batrider,Tiny,Lich,Shadow Fiend,Invoker,Undying,Hoodwink,Clockwerk,16.712,1
+426996,8861735465,Europe,MOUZ,Yellow Submarine,Drow Ranger,Nature's Prophet,Dark Seer,Spirit Breaker,Witch Doctor,Tiny,Invoker,Lycan,Batrider,Ringmaster,-60.18,0
+426997,8861788724,Europe,Virtus.pro,Inner Circle,Drow Ranger,Storm Spirit,Undying,Keeper of the Light,Winter Wyvern,Nature's Prophet,Ember Spirit,Timbersaw,Hoodwink,Enchantress,-16.93,0
+426997,8861864250,Europe,Inner Circle,Virtus.pro,Clinkz,Storm Spirit,Timbersaw,Rubick,Axe,Spectre,Earth Spirit,Undying,Dark Willow,Winter Wyvern,-3.891,0
+426997,8861948825,Europe,Inner Circle,Virtus.pro,Kez,Invoker,Undying,Hoodwink,Enchantress,Shadow Fiend,Pangolier,Centaur Warrunner,Dark Willow,Winter Wyvern,4.704,0
+426998,8862046937,Europe,Power Rangers,L1ga Team,Magnus,Timbersaw,Snapfire,Clockwerk,Silencer,Drow Ranger,Ember Spirit,Centaur Warrunner,Hoodwink,Undying,3.841,1
+426998,8862170836,Europe,L1ga Team,Power Rangers,Terrorblade,Storm Spirit,Underlord,Bane,Enchantress,Luna,Queen of Pain,Beastmaster,Treant Protector,Silencer,33.39,1
+426998,8862268885,Europe,L1ga Team,Power Rangers,Nature's Prophet,Storm Spirit,Beastmaster,Clockwerk,Bane,Necrophos,Leshrac,Snapfire,Treant Protector,Silencer,-23.914,0
+426999,8862359075,Europe,4ikibamboni,PARIVISION,Medusa,Huskar,Batrider,Treant Protector,Marci,Kez,Leshrac,Doom,Keeper of the Light,Grimstroke,-2.667,0
+427028,8857411776,Southeast Asia,Mentality Monster,Grind Back,Tiny,Snapfire,Timbersaw,Magnus,Phoenix,Luna,Storm Spirit,Axe,Rubick,Treant Protector,23.284,0
+427028,8857442251,Southeast Asia,Mentality Monster,Grind Back,Meepo,Ember Spirit,Snapfire,Rubick,Treant Protector,Necrophos,Pangolier,Dawnbreaker,Keeper of the Light,Lich,14.695,0
+427029,8857503648,Southeast Asia,InterActive Philippines,Yangon Galacticos,Tiny,Void Spirit,Primal Beast,Phoenix,Skywrath Mage,Terrorblade,Puck,Doom,Hoodwink,Crystal Maiden,-14.69,0
+427029,8857534603,Southeast Asia,InterActive Philippines,Yangon Galacticos,Naga Siren,Earth Spirit,Doom,Hoodwink,Keeper of the Light,Drow Ranger,Puck,Centaur Warrunner,Shadow Shaman,Undying,14.747,1
+427029,8857588451,Southeast Asia,InterActive Philippines,Yangon Galacticos,Terrorblade,Earth Spirit,Snapfire,Hoodwink,Spirit Breaker,Phantom Lancer,Storm Spirit,Doom,Lion,Silencer,-9.995,1
+427030,8858939215,Southeast Asia,Rekonix,Grind Back,Drow Ranger,Storm Spirit,Centaur Warrunner,Hoodwink,Enchantress,Necrophos,Pangolier,Slardar,Keeper of the Light,Bane,37.021,1
+427030,8858998340,Southeast Asia,Rekonix,Grind Back,Doom,Puck,Enigma,Rubick,Enchantress,Luna,Tiny,Axe,Windranger,Bane,-6.206,1
+427031,8857663074,Southeast Asia,Execration,Carstensz,Vengeful Spirit,Storm Spirit,Terrorblade,Largo,Bane,Tiny,Ember Spirit,Doom,Keeper of the Light,Silencer,-4.041,1
+427031,8857713100,Southeast Asia,Carstensz,Execration,Drow Ranger,Zeus,Slardar,Rubick,Treant Protector,Nature's Prophet,Snapfire,Terrorblade,Hoodwink,Chen,-25.737,0
+427032,8859056335,Southeast Asia,InterActive Philippines,OG,Clinkz,Ember Spirit,Doom,Phoenix,Hoodwink,Windranger,Puck,Beastmaster,Keeper of the Light,Bane,-12.958,0
+427032,8859165411,Southeast Asia,InterActive Philippines,OG,Meepo,Storm Spirit,Doom,Phoenix,Windranger,Vengeful Spirit,Puck,Centaur Warrunner,Hoodwink,Bane,3.027,0
+427033,8857773091,Southeast Asia,Direborn,GLYPH,Tiny,Ember Spirit,Timbersaw,Muerta,Phoenix,Luna,Storm Spirit,Doom,Hoodwink,Treant Protector,4.148,0
+427033,8857839176,Southeast Asia,GLYPH,Direborn,Kez,Zeus,Axe,Clockwerk,Enchantress,Nature's Prophet,Sand King,Beastmaster,Muerta,Treant Protector,47.374,1
+427034,8860247815,Southeast Asia,Rekonix,Execration,Naga Siren,Puck,Brewmaster,Tusk,Enchantress,Necrophos,Pangolier,Terrorblade,Bounty Hunter,Bane,-2.842,0
+427034,8860302120,Southeast Asia,Execration,Rekonix,Nature's Prophet,Viper,Underlord,Marci,Bane,Juggernaut,Storm Spirit,Beastmaster,Hoodwink,Lich,-4.547,0
+427034,8860369977,Southeast Asia,Rekonix,Execration,Tiny,Puck,Doom,Marci,Crystal Maiden,Drow Ranger,Pangolier,Lycan,Hoodwink,Winter Wyvern,-26.091,1
+427035,8860454696,Southeast Asia,GLYPH,OG,Drow Ranger,Huskar,Undying,Puck,Hoodwink,Muerta,Batrider,Night Stalker,Rubick,Clockwerk,9.143,0
+427035,8860532107,Southeast Asia,OG,GLYPH,Tiny,Night Stalker,Axe,Windranger,Ancient Apparition,Lifestealer,Puck,Timbersaw,Clockwerk,Winter Wyvern,7.71,1
+427036,8861740474,Southeast Asia,Rekonix,OG,Tiny,Zeus,Kunkka,Lion,Enchantress,Gyrocopter,Puck,Axe,Io,Nature's Prophet,-8.551,0
+427036,8861804868,Southeast Asia,Rekonix,OG,Gyrocopter,Void Spirit,Primal Beast,Hoodwink,Disruptor,Dragon Knight,Puck,Undying,Windranger,Nature's Prophet,-20.898,1
+427036,8861905178,Southeast Asia,Rekonix,OG,Kez,Void Spirit,Viper,Hoodwink,Lich,Windranger,Puck,Lycan,Gyrocopter,Disruptor,-1.477,0
+427037,8858693286,Southeast Asia,Yangon Galacticos,Carstensz,Luna,Earth Spirit,Doom,Lion,Treant Protector,Tiny,Puck,Dawnbreaker,Muerta,Phoenix,2.098,1
+427037,8858726463,Southeast Asia,Carstensz,Yangon Galacticos,Tiny,Snapfire,Brewmaster,Clockwerk,Rubick,Luna,Storm Spirit,Axe,Hoodwink,Enchantress,-19.236,1
+427037,8858763196,Southeast Asia,Carstensz,Yangon Galacticos,Shadow Fiend,Zeus,Slardar,Oracle,Hoodwink,Terrorblade,Earth Spirit,Dark Seer,Techies,Bane,9.684,1
+427038,8858821622,Southeast Asia,Mentality Monster,Direborn,Alchemist,Pangolier,Timbersaw,Keeper of the Light,Phoenix,Shadow Fiend,Invoker,Axe,Snapfire,Treant Protector,19.928,1
+427038,8858884246,Southeast Asia,Mentality Monster,Direborn,Meepo,Ember Spirit,Dark Seer,Snapfire,Ancient Apparition,Tiny,Pangolier,Dawnbreaker,Keeper of the Light,Lich,17.744,1
+427039,8860067580,Southeast Asia,Carstensz,Grind Back,Shadow Fiend,Viper,Brewmaster,Tusk,Bane,Monkey King,Storm Spirit,Nature's Prophet,Spirit Breaker,Enchantress,-13.793,0
+427039,8860108789,Southeast Asia,Grind Back,Carstensz,Muerta,Ember Spirit,Beastmaster,Keeper of the Light,Phoenix,Drow Ranger,Monkey King,Slardar,Largo,Bane,-7.723,1
+427040,8860146255,Southeast Asia,Mentality Monster,InterActive Philippines,Luna,Puck,Timbersaw,Largo,Phoenix,Shadow Fiend,Earth Spirit,Axe,Chen,Hoodwink,10.368,1
+427040,8860187335,Southeast Asia,InterActive Philippines,Mentality Monster,Muerta,Snapfire,Tidehunter,Phoenix,Spirit Breaker,Faceless Void,Ember Spirit,Timbersaw,Clockwerk,Warlock,7.848,0
+427041,8861612414,Southeast Asia,GLYPH,Grind Back,Shadow Fiend,Earth Spirit,Doom,Hoodwink,Bane,Medusa,Storm Spirit,Beastmaster,Windranger,Phoenix,19.659,1
+427041,8861641474,Southeast Asia,GLYPH,Grind Back,Terrorblade,Zeus,Doom,Spirit Breaker,Hoodwink,Luna,Puck,Largo,Tusk,Bane,-11.487,0
+427041,8861689034,Southeast Asia,GLYPH,Grind Back,Drow Ranger,Storm Spirit,Doom,Rubick,Treant Protector,Shadow Fiend,Puck,Primal Beast,Tusk,Phoenix,-10.583,0
+427042,8861486265,Southeast Asia,Execration,Mentality Monster,Clinkz,Puck,Doom,Spirit Breaker,Bane,Luna,Void Spirit,Largo,Keeper of the Light,Silencer,-40.373,1
+427042,8861527029,Southeast Asia,Mentality Monster,Execration,Phantom Lancer,Ember Spirit,Dark Seer,Snapfire,Ancient Apparition,Gyrocopter,Storm Spirit,Terrorblade,Keeper of the Light,Disruptor,14.75,1
+427042,8861575178,Southeast Asia,Mentality Monster,Execration,Luna,Earth Spirit,Io,Largo,Treant Protector,Necrophos,Snapfire,Terrorblade,Techies,Bane,-19.075,0
+427043,8862032169,Southeast Asia,Execration,Grind Back,Nature's Prophet,Storm Spirit,Brewmaster,Largo,Crystal Maiden,Tiny,Ember Spirit,Dark Seer,Tusk,Bane,-2.064,0
+427043,8862132459,Southeast Asia,Execration,Grind Back,Luna,Puck,Doom,Bounty Hunter,Phoenix,Shadow Fiend,Void Spirit,Primal Beast,Tusk,Enchantress,17.213,0
+426974,8853040245,South America,x5 Gaming,Lindorfitos,Drow Ranger,Kunkka,Dark Seer,Spirit Breaker,Enchantress,Tiny,Snapfire,Batrider,Hoodwink,Winter Wyvern,-39.737,1
+426974,8853175626,South America,x5 Gaming,Lindorfitos,Drow Ranger,Storm Spirit,Undying,Techies,Enchantress,Juggernaut,Pangolier,Snapfire,Tusk,Lich,11.538,0
+426974,8853249492,South America,Lindorfitos,x5 Gaming,Nature's Prophet,Snapfire,Batrider,Nyx Assassin,Undying,Luna,Primal Beast,Underlord,Rubick,Treant Protector,-32.375,1
+426975,8853327980,South America,RisingRage,Estar Backs,Drow Ranger,Queen of Pain,Visage,Pudge,Largo,Shadow Fiend,Ember Spirit,Undying,Lion,Omniknight,3.618,0
+426975,8853429174,South America,Estar Backs,RisingRage,Gyrocopter,Zeus,Axe,Hoodwink,Bane,Tiny,Snapfire,Visage,Clockwerk,Silencer,-21.024,1
+426976,8854675539,South America,Lindorfitos,LGD Gaming,Necrophos,Windranger,Largo,Hoodwink,Treant Protector,Drow Ranger,Timbersaw,Snapfire,Shadow Shaman,Clockwerk,-15.626,0
+426976,8854746589,South America,LGD Gaming,Lindorfitos,Drow Ranger,Beastmaster,Pangolier,Keeper of the Light,Bane,Kez,Earth Spirit,Largo,Windranger,Treant Protector,-10.917,1
+426977,8853523142,South America,Amaru Gaming,Red Hot Chili Pibble,Terrorblade,Storm Spirit,Underlord,Rubick,Jakiro,Ursa,Void Spirit,Largo,Clockwerk,Venomancer,12.883,1
+426977,8853573979,South America,Red Hot Chili Pibble,Amaru Gaming,Juggernaut,Huskar,Brewmaster,Techies,Lich,Lifestealer,Storm Spirit,Doom,Lion,Treant Protector,-24.234,0
+426978,8854803962,South America,Estar Backs,PlayTime,Medusa,Nature's Prophet,Snapfire,Techies,Clockwerk,Doom,Viper,Beastmaster,Nyx Assassin,Enchantress,-2.206,0
+426978,8854850750,South America,PlayTime,Estar Backs,Tiny,Pangolier,Lycan,Clockwerk,Enchantress,Shadow Fiend,Ember Spirit,Timbersaw,Tusk,Phoenix,-57.111,1
+426979,8853618398,South America,Hokori,Team Nemesis,Drow Ranger,Ember Spirit,Axe,Windranger,Enchantress,Doom,Puck,Lycan,Hoodwink,Bane,3.551,0
+426979,8853647647,South America,Hokori,Team Nemesis,Nature's Prophet,Puck,Underlord,Rubick,Phoenix,Tiny,Sniper,Slardar,Keeper of the Light,Lich,4.687,0
+426980,8855814502,South America,LGD Gaming,Amaru Gaming,Broodmother,Puck,Doom,Grimstroke,Bane,Vengeful Spirit,Earth Spirit,Lycan,Rubick,Enchantress,-2.102,1
+426980,8855894440,South America,Amaru Gaming,LGD Gaming,Drow Ranger,Pangolier,Brewmaster,Grimstroke,Silencer,Templar Assassin,Snapfire,Dark Seer,Clockwerk,Bane,-48.631,0
+426981,8855968667,South America,PlayTime,Team Nemesis,Tiny,Pangolier,Centaur Warrunner,Tusk,Batrider,Windranger,Nature's Prophet,Slardar,Keeper of the Light,Enchantress,9.351,1
+426981,8856020729,South America,Team Nemesis,PlayTime,Clinkz,Ember Spirit,Pangolier,Hoodwink,Winter Wyvern,Windranger,Kunkka,Beastmaster,Skywrath Mage,Bane,30.136,0
+426982,8857290092,South America,PlayTime,LGD Gaming,Shadow Fiend,Storm Spirit,Largo,Hoodwink,Ringmaster,Templar Assassin,Beastmaster,Pangolier,Keeper of the Light,Bane,54.294,1
+426982,8857324614,South America,LGD Gaming,PlayTime,Tiny,Beastmaster,Enigma,Hoodwink,Phoenix,Windranger,Kunkka,Largo,Clockwerk,Ringmaster,4.004,1
+426982,8857362150,South America,PlayTime,LGD Gaming,Necrophos,Tiny,Beastmaster,Snapfire,Phoenix,Gyrocopter,Pangolier,Kunkka,Hoodwink,Clockwerk,-7.18,0
+426984,8854470816,South America,Hokori,x5 Gaming,Tiny,Pangolier,Dark Seer,Hoodwink,Lich,Terrorblade,Kez,Beastmaster,Ringmaster,Bane,-23.414,1
+426984,8854572364,South America,Hokori,x5 Gaming,Windranger,Void Spirit,Bristleback,Tiny,Phoenix,Kez,Invoker,Underlord,Rubick,Winter Wyvern,4.947,1
+426985,8855486632,South America,Red Hot Chili Pibble,Lindorfitos,Tiny,Viper,Undying,Keeper of the Light,Disruptor,Faceless Void,Snapfire,Axe,Nyx Assassin,Enchantress,17.644,1
+426985,8855564822,South America,Red Hot Chili Pibble,Lindorfitos,Drow Ranger,Rubick,Doom,Treant Protector,Techies,Kez,Snapfire,Windranger,Tusk,Silencer,0.942,1
+426986,8855667234,South America,Estar Backs,Hokori,Tiny,Shadow Fiend,Snapfire,Nyx Assassin,Shadow Demon,Doom,Zeus,Dark Seer,Spirit Breaker,Bane,-8.841,1
+426986,8855749193,South America,Hokori,Estar Backs,Luna,Slardar,Viper,Hoodwink,Snapfire,Templar Assassin,Puck,Doom,Nyx Assassin,Bane,13.809,0
+426987,8857042103,South America,Red Hot Chili Pibble,Team Nemesis,Terrorblade,Zeus,Underlord,Nyx Assassin,Undying,Phantom Lancer,Snapfire,Doom,Lion,Bane,-0.212,0
+426987,8857142180,South America,Team Nemesis,Red Hot Chili Pibble,Drow Ranger,Slardar,Axe,Shadow Demon,Bane,Muerta,Pangolier,Centaur Warrunner,Hoodwink,Disruptor,52.149,0
+426987,8857226829,South America,Team Nemesis,Red Hot Chili Pibble,,,,,,,,,,,,1
+426988,8856731522,South America,Estar Backs,Amaru Gaming,Ursa,Ember Spirit,Beastmaster,Nyx Assassin,Enchantress,Phantom Assassin,Storm Spirit,Underlord,Lion,Witch Doctor,8.167,0
+426988,8856836199,South America,Amaru Gaming,Estar Backs,Phantom Assassin,Storm Spirit,Dawnbreaker,Grimstroke,Techies,Morphling,Ember Spirit,Beastmaster,Keeper of the Light,Enchantress,7.477,0
+426988,8856921723,South America,Amaru Gaming,Estar Backs,Abaddon,Storm Spirit,Underlord,Rubick,Skywrath Mage,Anti-Mage,Ember Spirit,Axe,Lion,Winter Wyvern,-8.553,1
+426989,8857423188,South America,Amaru Gaming,Team Nemesis,Muerta,Snapfire,Enigma,Windranger,Axe,Tiny,Necrophos,Pangolier,Hoodwink,Bane,-7.119,0
+426989,8857465914,South America,Amaru Gaming,Team Nemesis,Terrorblade,Earth Spirit,Axe,Clockwerk,Enchantress,Shadow Fiend,Invoker,Primal Beast,Hoodwink,Treant Protector,-23.947,1
+426989,8857522406,South America,Amaru Gaming,Team Nemesis,Medusa,Puck,Timbersaw,Clockwerk,Bane,Tiny,Sniper,Lycan,Keeper of the Light,Treant Protector,5.684,1
+426990,8858165744,South America,Amaru Gaming,PlayTime,Naga Siren,Storm Spirit,Axe,Windranger,Ancient Apparition,Monkey King,Viper,Enigma,Nyx Assassin,Hoodwink,35.716,0
+426990,8858252265,South America,PlayTime,Amaru Gaming,Tiny,Slardar,Lycan,Grimstroke,Enchantress,Terrorblade,Storm Spirit,Pangolier,Clockwerk,Crystal Maiden,-27.537,1
+426991,8858368963,South America,PlayTime,LGD Gaming,Tiny,Pangolier,Enigma,Skywrath Mage,Clockwerk,Kez,Beastmaster,Timbersaw,Grimstroke,Phoenix,0.823,0
+426991,8858445091,South America,LGD Gaming,PlayTime,Broodmother,Nature's Prophet,Beastmaster,Hoodwink,Silencer,Kez,Viper,Lycan,Clockwerk,Ringmaster,-5.092,1
+426991,8858503756,South America,PlayTime,LGD Gaming,Monkey King,Leshrac,Beastmaster,Clockwerk,Phoenix,Gyrocopter,Puck,Largo,Grimstroke,Omniknight,-5.247,0
+426961,8852543650,China,Roar Gaming,Team Refuser,Shadow Fiend,Ember Spirit,Tidehunter,Hoodwink,Axe,Necrophos,Windranger,Dawnbreaker,Tusk,Phoenix,-5.301,0
+426961,8852591167,China,Roar Gaming,Team Refuser,Shadow Fiend,Ember Spirit,Axe,Rubick,Undying,Windranger,Viper,Dark Seer,Spirit Breaker,Phoenix,2.49,0
+426962,8852623851,China,Cloud Rising,Team Resilience,Doom,Ember Spirit,Tidehunter,Hoodwink,Lich,Kez,Puck,Snapfire,Largo,Bane,-16.846,0
+426962,8852665706,China,Cloud Rising,Team Resilience,Templar Assassin,Ember Spirit,Axe,Keeper of the Light,Lich,Shadow Fiend,Monkey King,Pangolier,Lion,Treant Protector,-6.082,0
+426963,8852716636,China,Yakutou Brothers,Game Master,Windranger,Ember Spirit,Dawnbreaker,Shadow Shaman,Mirana,Kez,Storm Spirit,Snapfire,Rubick,Disruptor,23.969,1
+426963,8852757973,China,Yakutou Brothers,Game Master,Lifestealer,Storm Spirit,Brewmaster,Hoodwink,Bane,Weaver,Snapfire,Underlord,Rubick,Tusk,18.438,1
+426964,8852809218,China,Vici Gaming,Grey Track,Windranger,Snapfire,Axe,Nature's Prophet,Phoenix,Shadow Fiend,Ember Spirit,Timbersaw,Tusk,Bane,-30.263,1
+426964,8852889096,China,Grey Track,Vici Gaming,Muerta,Death Prophet,Dawnbreaker,Shadow Shaman,Undying,Kez,Shadow Fiend,Beastmaster,Windranger,Winter Wyvern,14.559,0
+426965,8853982663,China,Team Refuser,Team Resilience,Lifestealer,Storm Spirit,Timbersaw,Windranger,Bane,Kez,Ember Spirit,Largo,Keeper of the Light,Winter Wyvern,-16.525,0
+426965,8854031550,China,Team Resilience,Team Refuser,Alchemist,Pangolier,Snapfire,Clockwerk,Winter Wyvern,Windranger,Storm Spirit,Axe,Skywrath Mage,Phoenix,-11.131,1
+426966,8854153066,China,Yakutou Brothers,Vici Gaming,Terrorblade,Puck,Tidehunter,Rubick,Phoenix,Tiny,Slardar,Dark Seer,Mirana,Winter Wyvern,20.496,1
+426966,8854301438,China,Vici Gaming,Yakutou Brothers,Morphling,Queen of Pain,Beastmaster,Hoodwink,Phoenix,Weaver,Storm Spirit,Brewmaster,Lion,Mirana,31.137,0
+426967,8856273501,China,Yakutou Brothers,Team Resilience,Tiny,Storm Spirit,Doom,Hoodwink,Mirana,Drow Ranger,Ember Spirit,Pangolier,Techies,Clockwerk,22.489,0
+426967,8856318986,China,Team Resilience,Yakutou Brothers,Drow Ranger,Night Stalker,Necrophos,Lion,Witch Doctor,Naga Siren,Puck,Timbersaw,Rubick,Phoenix,31.412,1
+426968,8853766862,China,Cloud Rising,Roar Gaming,Necrophos,Storm Spirit,Primal Beast,Rubick,Warlock,Tiny,Shadow Fiend,Night Stalker,Lion,Bane,-5.622,0
+426968,8853816549,China,Roar Gaming,Cloud Rising,Terrorblade,Tiny,Slardar,Windranger,Silencer,Kez,Puck,Doom,Hoodwink,Witch Doctor,-4.978,0
+426968,8853851704,China,Cloud Rising,Roar Gaming,Necrophos,Storm Spirit,Primal Beast,Tusk,Phoenix,Muerta,Ember Spirit,Tidehunter,Techies,Axe,-1.063,1
+426969,8853900174,China,Game Master,Grey Track,Kez,Storm Spirit,Batrider,Lion,Winter Wyvern,Shadow Fiend,Death Prophet,Dawnbreaker,Shadow Shaman,Clockwerk,-10.377,1
+426969,8853931510,China,Grey Track,Game Master,Nature's Prophet,Ember Spirit,Viper,Rubick,Clockwerk,Shadow Fiend,Snapfire,Timbersaw,Lion,Largo,-1.517,0
+426970,8855077855,China,Vici Gaming,Cloud Rising,Windranger,Snapfire,Axe,Earthshaker,Phoenix,Ursa,Storm Spirit,Primal Beast,Tusk,Winter Wyvern,18.595,1
+426970,8855109208,China,Vici Gaming,Cloud Rising,Tiny,Sniper,Largo,Lion,Ancient Apparition,Drow Ranger,Queen of Pain,Beastmaster,Hoodwink,Phoenix,17.7,1
+426971,8854990489,China,Game Master,Team Refuser,Kez,Storm Spirit,Timbersaw,Lion,Silencer,Drow Ranger,Pangolier,Doom,Rubick,Clockwerk,9.073,0
+426971,8855025901,China,Team Refuser,Game Master,Drow Ranger,Pangolier,Dawnbreaker,Rubick,Phoenix,Muerta,Storm Spirit,Bristleback,Shadow Demon,Largo,13.658,1
+426972,8855188139,China,Vici Gaming,Team Refuser,Shadow Fiend,Pangolier,Brewmaster,Rubick,Bane,Muerta,Ember Spirit,Beastmaster,Keeper of the Light,Silencer,36.254,1
+426972,8855242704,China,Vici Gaming,Team Refuser,Alchemist,Queen of Pain,Pangolier,Windranger,Silencer,Shadow Fiend,Storm Spirit,Necrophos,Keeper of the Light,Largo,24.983,0
+426972,8855342929,China,Vici Gaming,Team Refuser,Tiny,Sniper,Timbersaw,Earthshaker,Ancient Apparition,Drow Ranger,Storm Spirit,Undying,Rubick,Silencer,-1.404,1
+426973,8856401359,China,Vici Gaming,Yakutou Brothers,Shadow Fiend,Slardar,Underlord,Rubick,Phoenix,Terrorblade,Puck,Marci,Lion,Mirana,-9.026,0
+426973,8856447323,China,Yakutou Brothers,Vici Gaming,Templar Assassin,Pangolier,Timbersaw,Lion,Silencer,Ursa,Snapfire,Doom,Windranger,Bane,16.868,0
+426973,8856501050,China,Vici Gaming,Yakutou Brothers,Tiny,Sniper,Timbersaw,Lion,Ancient Apparition,Shadow Fiend,Ember Spirit,Pangolier,Rubick,Treant Protector,-2.704,1
+426766,8834134219,EWC2026 Eastern Europe,Two Move,enjoy,Spectre,Ember Spirit,Doom,Hoodwink,Techies,Medusa,Snapfire,Night Stalker,Enchantress,Bane,-13.568,1
+426766,8834199052,EWC2026 Eastern Europe,Two Move,enjoy,Morphling,Storm Spirit,Dawnbreaker,Hoodwink,Techies,Alchemist,Queen of Pain,Snapfire,Rubick,Enchantress,4.866,1
+426767,8834137163,EWC2026 Eastern Europe,Modus,Rune Eaters,Phantom Lancer,Puck,Underlord,Lion,Treant Protector,Juggernaut,Huskar,Snapfire,Tusk,Lich,-0.142,1
+426767,8834230023,EWC2026 Eastern Europe,Rune Eaters,Modus,Drow Ranger,Monkey King,Largo,Ringmaster,Undying,Alchemist,Void Spirit,Doom,Hoodwink,Witch Doctor,0.023,0
+426768,8834372136,EWC2026 Eastern Europe,Inner Circle,L1ga Team,Tiny,Pangolier,Dawnbreaker,Ringmaster,Winter Wyvern,Shadow Fiend,Invoker,Axe,Mirana,Bane,-8.753,0
+426768,8834503568,EWC2026 Eastern Europe,L1ga Team,Inner Circle,Drow Ranger,Snapfire,Dawnbreaker,Mirana,Bane,Shadow Fiend,Storm Spirit,Axe,Dark Willow,Tusk,-2.95,1
+426769,8834376655,EWC2026 Eastern Europe,Poor Rangers,Team G,Magnus,Viper,Doom,Hoodwink,Silencer,Kez,Queen of Pain,Axe,Techies,Phoenix,10.388,0
+426769,8834507847,EWC2026 Eastern Europe,Team G,Poor Rangers,Kez,Huskar,Doom,Lion,Winter Wyvern,Drow Ranger,Tiny,Slardar,Windranger,Lich,14.369,0
+426769,8834622484,EWC2026 Eastern Europe,Team G,Poor Rangers,Shadow Fiend,Slardar,Timbersaw,Techies,Chen,Magnus,Tiny,Axe,Shadow Demon,Lich,7.951,0
+426770,8835373075,EWC2026 Eastern Europe,Two Move,Modus,Slark,Ember Spirit,Largo,Clockwerk,Winter Wyvern,Tiny,Storm Spirit,Lycan,Grimstroke,Enchantress,-21.478,1
+426770,8835460923,EWC2026 Eastern Europe,Two Move,Modus,Muerta,Ember Spirit,Doom,Snapfire,Treant Protector,Medusa,Void Spirit,Beastmaster,Hoodwink,Silencer,18.129,1
+426771,8835609186,EWC2026 Eastern Europe,Poor Rangers,L1ga Team,Drow Ranger,Zeus,Beastmaster,Phoenix,Clockwerk,Shadow Fiend,Storm Spirit,Dawnbreaker,Snapfire,Treant Protector,6.448,1
+426771,8835728100,EWC2026 Eastern Europe,Poor Rangers,L1ga Team,Drow Ranger,Viper,Centaur Warrunner,Windranger,Tusk,Faceless Void,Keeper of the Light,Doom,Snapfire,Winter Wyvern,0.599,1
+426773,8834699467,EWC2026 Eastern Europe,enjoy,Rune Eaters,Shadow Fiend,Nature's Prophet,Beastmaster,Keeper of the Light,Bane,Necrophos,Viper,Snapfire,Tusk,Treant Protector,8.616,0
+426773,8834794786,EWC2026 Eastern Europe,enjoy,Rune Eaters,Tiny,Storm Spirit,Doom,Rubick,Lich,Drow Ranger,Snapfire,Dawnbreaker,Spirit Breaker,Enchantress,24.039,1
+426773,8834864233,EWC2026 Eastern Europe,enjoy,Rune Eaters,Drow Ranger,Void Spirit,Axe,Windranger,Lich,Doom,Keeper of the Light,Kunkka,Rubick,Witch Doctor,-1.036,1
+426774,8834710843,EWC2026 Eastern Europe,Team G,Inner Circle,Kez,Ember Spirit,Underlord,Techies,Witch Doctor,Shadow Fiend,Necrophos,Timbersaw,Spirit Breaker,Bane,18.37,0
+426774,8834808503,EWC2026 Eastern Europe,Team G,Inner Circle,Kez,Queen of Pain,Dawnbreaker,Techies,Witch Doctor,Drow Ranger,Viper,Tidehunter,Tusk,Bane,-20.536,0
+426775,8836624153,EWC2026 Eastern Europe,enjoy,L1ga Team,Drow Ranger,Viper,Doom,Windranger,Disruptor,Nature's Prophet,Storm Spirit,Batrider,Largo,Clockwerk,-2.279,0
+426775,8836692392,EWC2026 Eastern Europe,enjoy,L1ga Team,Phantom Lancer,Puck,Axe,Techies,Treant Protector,Drow Ranger,Huskar,Largo,Lion,Batrider,37.921,1
+426775,8836750303,EWC2026 Eastern Europe,enjoy,L1ga Team,Kez,Ember Spirit,Axe,Techies,Witch Doctor,Drow Ranger,Storm Spirit,Primal Beast,Mirana,Bane,-2.879,0
+426776,8836897842,EWC2026 Eastern Europe,Modus,Inner Circle,Drow Ranger,Storm Spirit,Underlord,Rubick,Lich,Shadow Fiend,Snapfire,Brewmaster,Dark Willow,Treant Protector,5.755,0
+426776,8837052943,EWC2026 Eastern Europe,Modus,Inner Circle,Kez,Ember Spirit,Largo,Lion,Witch Doctor,Terrorblade,Slardar,Snapfire,Tusk,Lich,-4.269,1
+426776,8837134119,EWC2026 Eastern Europe,Modus,Inner Circle,Tiny,Ember Spirit,Largo,Windranger,Bane,Kez,Monkey King,Axe,Rubick,Phoenix,32.017,0
+426737,8832809518,EWC2026 Western Europe,LGD Gaming,Balu Team,Drow Ranger,Largo,Axe,Hoodwink,Clockwerk,Kez,Ember Spirit,Pangolier,Windranger,Lich,25.815,1
+426737,8832870869,EWC2026 Western Europe,Balu Team,LGD Gaming,Monkey King,Puck,Bristleback,Windranger,Lich,Lone Druid,Night Stalker,Axe,Techies,Treant Protector,-7.406,0
+426738,8832812084,EWC2026 Western Europe,Pipsqueak+4,Team Lynx,Tiny,Ember Spirit,Beastmaster,Nyx Assassin,Bane,Kez,Pangolier,Dawnbreaker,Rubick,Techies,-26.177,1
+426738,8832889451,EWC2026 Western Europe,Team Lynx,Pipsqueak+4,Drow Ranger,Tiny,Tidehunter,Hoodwink,Phoenix,Alchemist,Queen of Pain,Kunkka,Batrider,Bane,-26.758,0
+426739,8833136898,EWC2026 Western Europe,Zero Tenacity,F9 Team,Kez,Viper,Pangolier,Rubick,Ringmaster,Drow Ranger,Ember Spirit,Dawnbreaker,Skywrath Mage,Phoenix,5.198,1
+426739,8833220211,EWC2026 Western Europe,F9 Team,Zero Tenacity,Kez,Pangolier,Phoenix,Tusk,Hoodwink,Windranger,Storm Spirit,Lone Druid,Grimstroke,Treant Protector,-11.966,0
+426740,8833131359,EWC2026 Western Europe,Natus Vincere,Flame Team,Ursa,Storm Spirit,Largo,Dark Willow,Warlock,Windranger,Marci,Doom,Rubick,Tusk,17.721,0
+426740,8833236216,EWC2026 Western Europe,Flame Team,Natus Vincere,Windranger,Invoker,Slardar,Bane,Clockwerk,Shadow Fiend,Pangolier,Centaur Warrunner,Hoodwink,Treant Protector,21.829,0
+426740,8833327581,EWC2026 Western Europe,Flame Team,Natus Vincere,Huskar,Puck,Centaur Warrunner,Rubick,Treant Protector,Necrophos,Nature's Prophet,Dawnbreaker,Tusk,Ancient Apparition,-25.985,0
+426741,8833489412,EWC2026 Western Europe,LGD Gaming,Pipsqueak+4,Drow Ranger,Viper,Batrider,Windranger,Bane,Terrorblade,Sniper,Mars,Snapfire,Tusk,-16.156,1
+426741,8833592202,EWC2026 Western Europe,Pipsqueak+4,LGD Gaming,Tiny,Zeus,Axe,Huskar,Batrider,Drow Ranger,Sniper,Doom,Hoodwink,Clockwerk,9.619,0
+426742,8833492242,EWC2026 Western Europe,Zero Tenacity,Natus Vincere,Gyrocopter,Pangolier,Beastmaster,Mirana,Clockwerk,Nature's Prophet,Kez,Enigma,Hoodwink,Bane,-39.485,0
+426742,8833570075,EWC2026 Western Europe,Zero Tenacity,Natus Vincere,Tiny,Viper,Lycan,Hoodwink,Rubick,Shadow Fiend,Invoker,Pangolier,Keeper of the Light,Bane,-17.456,0
+426743,8835428935,EWC2026 Western Europe,LGD Gaming,Natus Vincere,Luna,Timbersaw,Beastmaster,Grimstroke,Bane,Ursa,Tiny,Pangolier,Hoodwink,Shadow Demon,14.895,1
+426743,8835490699,EWC2026 Western Europe,Natus Vincere,LGD Gaming,Terrorblade,Keeper of the Light,Timbersaw,Tusk,Bane,Luna,Viper,Enigma,Rubick,Clockwerk,23.01,1
+426743,8835564287,EWC2026 Western Europe,LGD Gaming,Natus Vincere,Kez,Huskar,Batrider,Rubick,Hoodwink,Doom,Pangolier,Enigma,Clockwerk,Silencer,21.026,1
+426744,8834190489,EWC2026 Western Europe,Team Lynx,Balu Team,Faceless Void,Slardar,Primal Beast,Windranger,Phoenix,Necrophos,Puck,Bristleback,Winter Wyvern,Snapfire,16.717,1
+426744,8834244800,EWC2026 Western Europe,Balu Team,Team Lynx,Tiny,Viper,Monkey King,Hoodwink,Bane,Lone Druid,Storm Spirit,Underlord,Dark Willow,Lich,4.788,0
+426745,8834190956,EWC2026 Western Europe,Flame Team,F9 Team,Ursa,Keeper of the Light,Beastmaster,Hoodwink,Disruptor,Windranger,Snapfire,Underlord,Skywrath Mage,Treant Protector,16.855,1
+426745,8834238278,EWC2026 Western Europe,F9 Team,Flame Team,Terrorblade,Queen of Pain,Windranger,Shadow Demon,Warlock,Lone Druid,Pangolier,Dark Seer,Rubick,Tusk,14.462,0
+426746,8834466305,EWC2026 Western Europe,Zero Tenacity,Team Lynx,Shadow Fiend,Puck,Enigma,Nyx Assassin,Bane,Juggernaut,Tiny,Largo,Hoodwink,Techies,-0.001,1
+426746,8834573464,EWC2026 Western Europe,Team Lynx,Zero Tenacity,Lifestealer,Storm Spirit,Underlord,Rubick,Phoenix,Drow Ranger,Ember Spirit,Largo,Ringmaster,Treant Protector,-23.242,1
+426746,8834664247,EWC2026 Western Europe,Zero Tenacity,Team Lynx,Faceless Void,Storm Spirit,Batrider,Skywrath Mage,Clockwerk,Anti-Mage,Razor,Axe,Windranger,Phoenix,-3.04,0
+426747,8834470799,EWC2026 Western Europe,Pipsqueak+4,Flame Team,Lone Druid,Void Spirit,Axe,Rubick,Techies,Windranger,Invoker,Viper,Hoodwink,Clockwerk,12.911,1
+426747,8834583981,EWC2026 Western Europe,Flame Team,Pipsqueak+4,Naga Siren,Puck,Beastmaster,Rubick,Silencer,Clinkz,Slardar,Snapfire,Lion,Treant Protector,-3.003,0
+426748,8834780383,EWC2026 Western Europe,Team Lynx,Pipsqueak+4,Tiny,Queen of Pain,Underlord,Rubick,Techies,Alchemist,Pangolier,Beastmaster,Hoodwink,Lich,3.226,0
+426748,8834889454,EWC2026 Western Europe,Pipsqueak+4,Team Lynx,Tiny,Pangolier,Doom,Rubick,Treant Protector,Luna,Storm Spirit,Axe,Windranger,Techies,8.324,1
+426749,8835703860,EWC2026 Western Europe,Pipsqueak+4,Natus Vincere,Lifestealer,Viper,Pangolier,Hoodwink,Bane,Weaver,Kez,Underlord,Rubick,Oracle,36.377,1
+426749,8835818773,EWC2026 Western Europe,Natus Vincere,Pipsqueak+4,Windranger,Pangolier,Alchemist,Hoodwink,Oracle,Tiny,Queen of Pain,Doom,Lion,Batrider,20.62,1
+426749,8835914003,EWC2026 Western Europe,Pipsqueak+4,Natus Vincere,Drow Ranger,Slardar,Doom,Hoodwink,Treant Protector,Ursa,Invoker,Alchemist,Rubick,Lich,44.127,1
+426778,8836442480,EWC2026 Southeast Asia,Rekonix,Grind Back,Lifestealer,Tiny,Primal Beast,Lion,Lich,Drow Ranger,Puck,Dark Seer,Nyx Assassin,Phoenix,0.399,1
+426778,8836485118,EWC2026 Southeast Asia,Rekonix,Grind Back,Luna,Storm Spirit,Pangolier,Hoodwink,Silencer,Drow Ranger,Ember Spirit,Snapfire,Tusk,Rubick,6.147,1
+426779,8836445371,EWC2026 Southeast Asia,GLYPH,Carstensz,Drow Ranger,Pangolier,Snapfire,Hoodwink,Bane,Kez,Zeus,Slardar,Silencer,Rubick,0.346,0
+426779,8836485094,EWC2026 Southeast Asia,GLYPH,Carstensz,Clinkz,Invoker,Brewmaster,Rubick,Winter Wyvern,Necrophos,Void Spirit,Beastmaster,Bane,Windranger,-19.757,1
+426779,8836546827,EWC2026 Southeast Asia,GLYPH,Carstensz,Windranger,Viper,Beastmaster,Keeper of the Light,Bane,Necrophos,Ember Spirit,Axe,Clockwerk,Muerta,24.747,1
+426780,8836583316,EWC2026 Southeast Asia,Execration,D family,Kez,Ember Spirit,Nature's Prophet,Rubick,Chen,Gyrocopter,Monkey King,Beastmaster,Techies,Lich,17.422,1
+426780,8836641131,EWC2026 Southeast Asia,D family,Execration,Slark,Ember Spirit,Snapfire,Tusk,Oracle,Clinkz,Storm Spirit,Underlord,Keeper of the Light,Treant Protector,-19.239,0
+426781,8836585276,EWC2026 Southeast Asia,Direborn,Mentality Monster,Kez,Ember Spirit,Dawnbreaker,Skywrath Mage,Silencer,Drow Ranger,Viper,Timbersaw,Rubick,Tusk,-1.873,1
+426781,8836661376,EWC2026 Southeast Asia,Direborn,Mentality Monster,Tiny,Ember Spirit,Night Stalker,Windranger,Rubick,Luna,Storm Spirit,Dawnbreaker,Snapfire,Silencer,13.964,1
+426782,8836793131,EWC2026 Southeast Asia,Rekonix,GLYPH,Lifestealer,Queen of Pain,Axe,Hoodwink,Lich,Windranger,Storm Spirit,Brewmaster,Tusk,Bane,16.064,0
+426782,8836916511,EWC2026 Southeast Asia,Rekonix,GLYPH,Naga Siren,Puck,Axe,Tusk,Enchantress,Tiny,Void Spirit,Doom,Rubick,Bane,-29.198,1
+426782,8837016390,EWC2026 Southeast Asia,Rekonix,GLYPH,Drow Ranger,Huskar,Axe,Snapfire,Enchantress,Shadow Fiend,Storm Spirit,Primal Beast,Rubick,Bane,9.732,0
+426783,8836784177,EWC2026 Southeast Asia,Direborn,Execration,Tiny,Sand King,Underlord,Windranger,Silencer,Monkey King,Puck,Lycan,Techies,Treant Protector,-11.153,0
+426783,8836872602,EWC2026 Southeast Asia,Direborn,Execration,Monkey King,Storm Spirit,Dawnbreaker,Hoodwink,Silencer,Lone Druid,Pangolier,Doom,Tusk,Chen,-51.078,0
+426784,8838026419,EWC2026 Southeast Asia,GLYPH,Execration,Tiny,Storm Spirit,Omniknight,Windranger,Enchantress,Luna,Pangolier,Doom,Keeper of the Light,Crystal Maiden,0.091,0
+426784,8838121325,EWC2026 Southeast Asia,Execration,GLYPH,Kez,Ember Spirit,Nature's Prophet,Techies,Crystal Maiden,Windranger,Storm Spirit,Beastmaster,Lion,Treant Protector,25.407,0
+426784,8838211696,EWC2026 Southeast Asia,GLYPH,Execration,Shadow Fiend,Storm Spirit,Tidehunter,Tusk,Bane,Terrorblade,Ember Spirit,Lycan,Grimstroke,Enchantress,-13.822,1
+426785,8837690631,EWC2026 Southeast Asia,Carstensz,Grind Back,Terrorblade,Puck,Dawnbreaker,Lich,Hoodwink,Monkey King,Void Spirit,Snapfire,Spirit Breaker,Bane,-4.705,0
+426785,8837725916,EWC2026 Southeast Asia,Carstensz,Grind Back,Tiny,Snapfire,Tidehunter,Bane,Muerta,Shadow Fiend,Storm Spirit,Nature's Prophet,Nyx Assassin,Lich,-7.481,1
+426785,8837759074,EWC2026 Southeast Asia,Carstensz,Grind Back,Necrophos,Snapfire,Centaur Warrunner,Bane,Tusk,Windranger,Storm Spirit,Brewmaster,Rubick,Venomancer,15.679,1
+426786,8837692542,EWC2026 Southeast Asia,Mentality Monster,D family,Shadow Fiend,Pangolier,Lycan,Clockwerk,Treant Protector,Muerta,Void Spirit,Brewmaster,Rubick,Axe,-28.411,1
+426786,8837724891,EWC2026 Southeast Asia,D family,Mentality Monster,Phantom Lancer,Queen of Pain,Underlord,Keeper of the Light,Lich,Clinkz,Invoker,Lycan,Clockwerk,Treant Protector,46.771,0
+426787,8837824128,EWC2026 Southeast Asia,Direborn,Carstensz,Shadow Fiend,Ember Spirit,Dawnbreaker,Windranger,Silencer,Necrophos,Monkey King,Underlord,Bane,Snapfire,-5.165,0
+426787,8837887524,EWC2026 Southeast Asia,Direborn,Carstensz,Kez,Invoker,Tidehunter,Hoodwink,Winter Wyvern,Lone Druid,Pangolier,Axe,Lich,Lion,10.124,0
+426788,8837827200,EWC2026 Southeast Asia,Rekonix,Mentality Monster,Doom,Puck,Timbersaw,Rubick,Lich,Naga Siren,Pangolier,Primal Beast,Keeper of the Light,Silencer,20.85,1
+426788,8837889126,EWC2026 Southeast Asia,Rekonix,Mentality Monster,Faceless Void,Puck,Doom,Hoodwink,Enchantress,Tiny,Snapfire,Batrider,Largo,Silencer,41.787,0
+426788,8837936108,EWC2026 Southeast Asia,Mentality Monster,Rekonix,Naga Siren,Snapfire,Axe,Muerta,Tusk,Tiny,Puck,Primal Beast,Techies,Silencer,-45.251,0
+426789,8838023903,EWC2026 Southeast Asia,Rekonix,Carstensz,Drow Ranger,Pangolier,Primal Beast,Techies,Treant Protector,Windranger,Keeper of the Light,Slardar,Lich,Grimstroke,-14.306,1
+426789,8838124044,EWC2026 Southeast Asia,Rekonix,Carstensz,Shadow Fiend,Pangolier,Brewmaster,Tusk,Bane,Terrorblade,Storm Spirit,Slardar,Hoodwink,Rubick,-14.359,1
+426790,8838931537,EWC2026 Southeast Asia,Rekonix,Execration,Juggernaut,Storm Spirit,Brewmaster,Tusk,Lich,Weaver,Ember Spirit,Underlord,Windranger,Treant Protector,-30.164,1
+426790,8838975095,EWC2026 Southeast Asia,Rekonix,Execration,Tiny,Snapfire,Timbersaw,Lion,Lich,Windranger,Pangolier,Doom,Rubick,Treant Protector,-21.805,1
+426791,8839075338,EWC2026 Southeast Asia,Rekonix,GLYPH,Lone Druid,Ember Spirit,Viper,Marci,Lich,Shadow Fiend,Meepo,Beastmaster,Keeper of the Light,Tusk,-17.799,1
+426791,8839144191,EWC2026 Southeast Asia,Rekonix,GLYPH,Luna,Tiny,Pangolier,Tusk,Lich,Terrorblade,Puck,Brewmaster,Rubick,Winter Wyvern,-32.213,0
+426791,8839206225,EWC2026 Southeast Asia,Rekonix,GLYPH,Terrorblade,Puck,Timbersaw,Lion,Enchantress,Shadow Fiend,Ember Spirit,Tidehunter,Rubick,Tusk,-4.702,1
+426791,8839281131,EWC2026 Southeast Asia,GLYPH,Rekonix,Necrophos,Invoker,Brewmaster,Tusk,Winter Wyvern,Tiny,Pangolier,Timbersaw,Lion,Phoenix,9.438,1
+426791,8839371536,EWC2026 Southeast Asia,Rekonix,GLYPH,Tiny,Storm Spirit,Underlord,Rubick,Ancient Apparition,Clinkz,Invoker,Beastmaster,Lion,Winter Wyvern,11.847,1
+426798,8837138489,EWC2026 North America,Stormrage,GamerLegion,Terrorblade,Slardar,Doom,Phoenix,Lion,Drow Ranger,Kez,Axe,Bane,Tusk,-14.696,0
+426798,8837222901,EWC2026 North America,GamerLegion,Stormrage,Monkey King,Huskar,Largo,Keeper of the Light,Winter Wyvern,Tiny,Queen of Pain,Pangolier,Silencer,Rubick,54.907,1
+426800,8837414449,EWC2026 North America,Ignite,GamerLegion,Necrophos,Death Prophet,Dawnbreaker,Hoodwink,Jakiro,Muerta,Puck,Axe,Skywrath Mage,Clockwerk,-10.047,0
+426802,8838364056,EWC2026 North America,Stormrage,Ignite,Kez,Sniper,Largo,Silencer,Keeper of the Light,Faceless Void,Huskar,Tidehunter,Rubick,Phoenix,-29.663,0
+426802,8838454105,EWC2026 North America,Ignite,Stormrage,Tiny,Night Stalker,Underlord,Rubick,Tusk,Drow Ranger,Puck,Necrophos,Clockwerk,Dark Willow,15.205,0
+426802,8838520571,EWC2026 North America,Stormrage,Ignite,Lifestealer,Queen of Pain,Mars,Tusk,Phoenix,Drow Ranger,Ember Spirit,Slardar,Rubick,Ogre Magi,-4.982,0
+426803,8838642476,EWC2026 North America,GamerLegion,Ignite,Necrophos,Storm Spirit,Axe,Bane,Nature's Prophet,Drow Ranger,Void Spirit,Underlord,Rubick,Treant Protector,-8.828,1
+426803,8838688315,EWC2026 North America,Ignite,GamerLegion,Terrorblade,Keeper of the Light,Batrider,Clockwerk,Silencer,Phantom Lancer,Snapfire,Lycan,Lion,Venomancer,-48.069,0
+426803,8838730648,EWC2026 North America,GamerLegion,Ignite,Anti-Mage,Kez,Undying,Keeper of the Light,Witch Doctor,Juggernaut,Storm Spirit,Primal Beast,Rubick,Lich,21.394,1
+426751,8834714093,EWC2026 South America,Estar Backs,TeamDk,Luna,Keeper of the Light,Beastmaster,Shadow Demon,Jakiro,Drow Ranger,Necrophos,Kunkka,Clockwerk,Treant Protector,36.442,1
+426751,8834786538,EWC2026 South America,TeamDk,Estar Backs,Shadow Fiend,Void Spirit,Batrider,Rubick,Largo,Lone Druid,Storm Spirit,Axe,Hoodwink,Enchantress,18.739,1
+426751,8834867207,EWC2026 South America,TeamDk,Estar Backs,Necrophos,Ember Spirit,Timbersaw,Ringmaster,Bane,Shadow Fiend,Queen of Pain,Doom,Lion,Treant Protector,-28.937,0
+426753,8834728226,EWC2026 South America,Chandogs,Amaru Gaming,Kez,Void Spirit,Axe,Lion,Winter Wyvern,Lifestealer,Puck,Slardar,Windranger,Witch Doctor,-1.116,0
+426753,8834832296,EWC2026 South America,Amaru Gaming,Chandogs,Tiny,Queen of Pain,Underlord,Snapfire,Lich,Lone Druid,Storm Spirit,Tidehunter,Nyx Assassin,Silencer,22.954,0
+426753,8834932746,EWC2026 South America,Amaru Gaming,Chandogs,Lone Druid,Ember Spirit,Slardar,Muerta,Silencer,Drow Ranger,Puck,Dark Seer,Spirit Breaker,Hoodwink,-22.812,0
+426752,8834979014,EWC2026 South America,Hokori,Zetta Games,Shadow Fiend,Timbersaw,Axe,Techies,Undying,Drow Ranger,Pangolier,Slardar,Hoodwink,Treant Protector,0.707,1
+426752,8835021781,EWC2026 South America,Hokori,Zetta Games,Shadow Fiend,Storm Spirit,Snapfire,Tusk,Axe,Necrophos,Invoker,Slardar,Hoodwink,Bane,3.412,0
+426752,8835059673,EWC2026 South America,Zetta Games,Hokori,Kez,Night Stalker,Brewmaster,Enchantress,Lich,Storm Spirit,Timbersaw,Bristleback,Hoodwink,Crystal Maiden,-37.969,0
+426754,8835004262,EWC2026 South America,Team Nemesis,Red Hot Chili Pibble,Terrorblade,Pangolier,Nature's Prophet,Tusk,Winter Wyvern,Shadow Fiend,Storm Spirit,Slardar,Clockwerk,Bane,24.577,1
+426755,8835112249,EWC2026 South America,Estar Backs,Chandogs,Phantom Lancer,Storm Spirit,Timbersaw,Lion,Jakiro,Shadow Fiend,Void Spirit,Batrider,Clockwerk,Enchantress,17.781,1
+426755,8835147687,EWC2026 South America,Estar Backs,Chandogs,Shadow Fiend,Slardar,Axe,Techies,Bane,Templar Assassin,Ember Spirit,Timbersaw,Hoodwink,Silencer,-15.428,1
+426756,8835108601,EWC2026 South America,Hokori,Team Nemesis,Windranger,Queen of Pain,Bristleback,Techies,Treant Protector,Lone Druid,Keeper of the Light,Timbersaw,Tusk,Lich,-29.011,1
+426756,8835144271,EWC2026 South America,Team Nemesis,Hokori,Drow Ranger,Night Stalker,Largo,Lion,Treant Protector,Doom,Puck,Dawnbreaker,Techies,Enchantress,-10.422,0
+426757,8836359315,EWC2026 South America,Hokori,Estar Backs,Windranger,Snapfire,Largo,Skywrath Mage,Axe,Tiny,Storm Spirit,Dawnbreaker,Lion,Tusk,-6.798,0
+426757,8836397703,EWC2026 South America,Estar Backs,Hokori,Terrorblade,Puck,Mars,Hoodwink,Phoenix,Luna,Night Stalker,Enigma,Nyx Assassin,Enchantress,4.893,0
+426757,8836445234,EWC2026 South America,Hokori,Estar Backs,Shadow Fiend,Queen of Pain,Bristleback,Nyx Assassin,Winter Wyvern,Tiny,Kunkka,Beastmaster,Keeper of the Light,Phoenix,21.351,0
+426758,8835960490,EWC2026 South America,Amaru Gaming,TeamDk,Gyrocopter,Storm Spirit,Dawnbreaker,Hoodwink,Bane,Tiny,Death Prophet,Pangolier,Ringmaster,Enchantress,16.516,1
+426758,8836057732,EWC2026 South America,TeamDk,Amaru Gaming,Drow Ranger,Void Spirit,Beastmaster,Keeper of the Light,Jakiro,Phantom Assassin,Storm Spirit,Bristleback,Clockwerk,Enchantress,7.565,0
+426759,8835979999,EWC2026 South America,Zetta Games,Red Hot Chili Pibble,Necrophos,Invoker,Pangolier,Enchantress,Techies,Luna,Monkey King,Primal Beast,Hoodwink,Snapfire,-16.955,0
+426759,8836059527,EWC2026 South America,Red Hot Chili Pibble,Zetta Games,Shadow Fiend,Snapfire,Dawnbreaker,Tusk,Disruptor,Pudge,Pangolier,Slardar,Phoenix,Bane,5.958,0
+426759,8836144558,EWC2026 South America,Red Hot Chili Pibble,Zetta Games,Terrorblade,Snapfire,Bristleback,Rubick,Disruptor,Pudge,Pangolier,Slardar,Phoenix,Bane,-2.274,1
+426760,8836220468,EWC2026 South America,Team Nemesis,Amaru Gaming,Tiny,Sniper,Axe,Hoodwink,Silencer,Abaddon,Snapfire,Beastmaster,Rubick,Bane,6.119,1
+426760,8836292316,EWC2026 South America,Team Nemesis,Amaru Gaming,Tiny,Puck,Doom,Clockwerk,Lich,Ursa,Void Spirit,Underlord,Hoodwink,Enchantress,-16.377,1
+426761,8836222114,EWC2026 South America,Chandogs,Red Hot Chili Pibble,Phantom Lancer,Storm Spirit,Timbersaw,Snapfire,Hoodwink,Muerta,Rubick,Batrider,Spirit Breaker,Treant Protector,-38.034,0
+426761,8836275621,EWC2026 South America,Red Hot Chili Pibble,Chandogs,Tiny,Rubick,Tidehunter,Techies,Disruptor,Kez,Snapfire,Axe,Nyx Assassin,Lich,-8.909,1
+426762,8836358188,EWC2026 South America,Team Nemesis,Red Hot Chili Pibble,Kez,Pangolier,Bristleback,Hoodwink,Bane,Doom,Riki,Phoenix,Clockwerk,Grimstroke,0.38,1
+426762,8836393663,EWC2026 South America,Team Nemesis,Red Hot Chili Pibble,Drow Ranger,Storm Spirit,Axe,Hoodwink,Treant Protector,Tiny,Shadow Fiend,Batrider,Spirit Breaker,Phoenix,-15.727,1
+426763,8837192214,EWC2026 South America,Team Nemesis,Hokori,Drow Ranger,Sniper,Axe,Rubick,Treant Protector,Ursa,Puck,Largo,Hoodwink,Venomancer,10.337,1
+426763,8837288943,EWC2026 South America,Hokori,Team Nemesis,Tiny,Beastmaster,Timbersaw,Rubick,Silencer,Terrorblade,Snapfire,Bristleback,Clockwerk,Lich,19.712,0
+426764,8837463516,EWC2026 South America,Team Nemesis,Estar Backs,Doom,Queen of Pain,Pangolier,Shadow Demon,Treant Protector,Meepo,Snapfire,Underlord,Windranger,Bane,-17.295,1
+426764,8837519479,EWC2026 South America,Team Nemesis,Estar Backs,Tiny,Ember Spirit,Pangolier,Lion,Winter Wyvern,Templar Assassin,Queen of Pain,Slardar,Hoodwink,Treant Protector,-8.489,0
+426764,8837560468,EWC2026 South America,Estar Backs,Team Nemesis,Monkey King,Queen of Pain,Tiny,Lion,Techies,Terrorblade,Snapfire,Timbersaw,Tusk,Lich,-8.327,0
+426764,8837603031,EWC2026 South America,Team Nemesis,Estar Backs,Drow Ranger,Queen of Pain,Slardar,Hoodwink,Bane,Windranger,Storm Spirit,Timbersaw,Shadow Demon,Clockwerk,-4.961,1
+426792,8835387039,EWC2026 MESWA,Nigma Galaxy,K.O.,Kez,Void Spirit,Timbersaw,Nyx Assassin,Keeper of the Light,Faceless Void,Pangolier,Beastmaster,Phoenix,Snapfire,15.76,1
+426792,8835429068,EWC2026 MESWA,K.O.,Nigma Galaxy,Slark,Viper,Axe,Keeper of the Light,Disruptor,Meepo,Beastmaster,Snapfire,Nyx Assassin,Bane,0.538,0
+426793,8835380966,EWC2026 MESWA,sifr00,ALL GOOD,Phantom Lancer,Alchemist,Void Spirit,Venomancer,Rubick,Tiny,Earthshaker,Death Prophet,Spirit Breaker,Ringmaster,-6.322,1
+426793,8835433698,EWC2026 MESWA,sifr00,ALL GOOD,Drow Ranger,Tusk,Pangolier,Dawnbreaker,Rubick,Shadow Fiend,Void Spirit,Mars,Bounty Hunter,Disruptor,-0.534,0
+426793,8835480922,EWC2026 MESWA,ALL GOOD,sifr00,Lifestealer,Ember Spirit,Beastmaster,Tusk,Hoodwink,Phantom Lancer,Keeper of the Light,Batrider,Mars,Phoenix,-3.956,0
+426794,8835609179,EWC2026 MESWA,Nigma Galaxy,sifr00,Drow Ranger,Slardar,Timbersaw,Lich,Io,Shadow Fiend,Ember Spirit,Pudge,Dawnbreaker,Disruptor,-9.337,1
+426794,8835684858,EWC2026 MESWA,Nigma Galaxy,sifr00,Shadow Fiend,Beastmaster,Tidehunter,Clockwerk,Keeper of the Light,Kez,Tiny,Silencer,Bounty Hunter,Magnus,16.01,1
+426795,8835623302,EWC2026 MESWA,K.O.,ALL GOOD,Terrorblade,Snapfire,Timbersaw,Techies,Venomancer,Kez,Slardar,Magnus,Nyx Assassin,Witch Doctor,-19.742,1
+426795,8835734817,EWC2026 MESWA,K.O.,ALL GOOD,Necrophos,Snapfire,Underlord,Tusk,Chen,Tiny,Zeus,Largo,Techies,Phoenix,-9.118,1
+426797,8836846548,EWC2026 MESWA,K.O.,Nigma Galaxy,Faceless Void,Queen of Pain,Timbersaw,Keeper of the Light,Phoenix,Shadow Fiend,Pangolier,Beastmaster,Lich,Bane,5.505,0
+426797,8836936103,EWC2026 MESWA,Nigma Galaxy,K.O.,Shadow Fiend,Zeus,Timbersaw,Lich,Bane,Faceless Void,Snapfire,Dawnbreaker,Phoenix,Winter Wyvern,3.023,1
+426797,8837019318,EWC2026 MESWA,K.O.,Nigma Galaxy,Nature's Prophet,Zeus,Timbersaw,Techies,Treant Protector,Shadow Fiend,Snapfire,Primal Beast,Lich,Dazzle,-10.379,0
