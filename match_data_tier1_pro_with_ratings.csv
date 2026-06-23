@@ -1,0 +1,366 @@
+dltv_series_id,dota_match_id,region,team_radiant,team_dire,radiant_pick_1,radiant_pick_2,radiant_pick_3,radiant_pick_4,radiant_pick_5,dire_pick_1,dire_pick_2,dire_pick_3,dire_pick_4,dire_pick_5,stratz_synergy_score,radiant_win,radiant_rating,dire_rating
+426182,8777630244,PGL Wallachia S8,Team Liquid,BetBoom Team,Windranger,Slardar,Brewmaster,Hoodwink,Lich,Monkey King,Ember Spirit,Axe,Rubick,Winter Wyvern,-19.137,0,1716,1741
+426182,8777714725,PGL Wallachia S8,BetBoom Team,Team Liquid,Kez,Queen of Pain,Dawnbreaker,Rubick,Silencer,Tiny,Ember Spirit,Lycan,Keeper of the Light,Phoenix,-2.904,1,1741,1716
+426192,8779067796,PGL Wallachia S8,BetBoom Team,Team Falcons,Alchemist,Ember Spirit,Undying,Lion,Bane,Lone Druid,Queen of Pain,Tidehunter,Shadow Shaman,Phoenix,5.907,0,1741,1751
+426192,8779155491,PGL Wallachia S8,Team Falcons,BetBoom Team,Lone Druid,Queen of Pain,Underlord,Rubick,Enchantress,Alchemist,Void Spirit,Dawnbreaker,Hoodwink,Crystal Maiden,-17.782,0,1751,1741
+426192,8779265864,PGL Wallachia S8,BetBoom Team,Team Falcons,Tiny,Pangolier,Dawnbreaker,Lion,Silencer,Lone Druid,Primal Beast,Underlord,Clockwerk,Phoenix,-18.728,1,1741,1751
+426175,8776170934,PGL Wallachia S8,South America Rejects,Aurora,Muerta,Ember Spirit,Underlord,Grimstroke,Hoodwink,Lone Druid,Pangolier,Slardar,Shadow Demon,Jakiro,-7.216,0,1564,1765
+426175,8776238601,PGL Wallachia S8,South America Rejects,Aurora,Monkey King,Ember Spirit,Slardar,Grimstroke,Shadow Demon,Tiny,Storm Spirit,Pangolier,Rubick,Jakiro,38.874,1,1564,1765
+426175,8776302295,PGL Wallachia S8,South America Rejects,Aurora,Windranger,Kunkka,Underlord,Grimstroke,Shadow Demon,Ursa,Monkey King,Pangolier,Hoodwink,Enchantress,-4.859,0,1564,1765
+426180,8777432261,PGL Wallachia S8,Xtreme Gaming,Aurora,Weaver,Sand King,Underlord,Hoodwink,Enchantress,Lone Druid,Ember Spirit,Pangolier,Batrider,Venomancer,27.729,1,1678,1765
+426180,8777495739,PGL Wallachia S8,Aurora,Xtreme Gaming,Lone Druid,Puck,Underlord,Hoodwink,Warlock,Beastmaster,Sand King,Bristleback,Shadow Demon,Ringmaster,2.57,1,1765,1678
+426180,8777560892,PGL Wallachia S8,Xtreme Gaming,Aurora,Weaver,Sand King,Primal Beast,Techies,Rubick,Lone Druid,Ember Spirit,Centaur Warrunner,Hoodwink,Warlock,14.777,0,1678,1765
+426194,8779372774,PGL Wallachia S8,PARIVISION,Aurora,Phantom Lancer,Tidehunter,Axe,Leshrac,Mirana,Windranger,Puck,Slardar,Hoodwink,Jakiro,24.599,0,1785,1765
+426194,8779478244,PGL Wallachia S8,PARIVISION,Aurora,Kez,Invoker,Slardar,Leshrac,Chen,Windranger,Queen of Pain,Timbersaw,Hoodwink,Phoenix,-1.641,1,1785,1765
+426194,8779581832,PGL Wallachia S8,PARIVISION,Aurora,Terrorblade,Void Spirit,Tidehunter,Keeper of the Light,Mirana,Faceless Void,Storm Spirit,Slardar,Hoodwink,Jakiro,18.036,0,1785,1765
+426176,8776345901,PGL Wallachia S8,PARIVISION,MOUZ,Kez,Slardar,Leshrac,Monkey King,Mirana,Phoenix,Sand King,Phantom Lancer,Clockwerk,Viper,-26.134,1,1785,1589
+426176,8776432038,PGL Wallachia S8,PARIVISION,MOUZ,Monkey King,Tidehunter,Invoker,Enchantress,Phoenix,Venomancer,Slardar,Muerta,Lion,Viper,-15.504,1,1785,1589
+426186,8778162915,PGL Wallachia S8,PARIVISION,Heroic,Phantom Lancer,Ember Spirit,Night Stalker,Rubick,Phoenix,Luna,Puck,Timbersaw,Hoodwink,Enchantress,17.228,1,1785,1727
+426186,8778254726,PGL Wallachia S8,PARIVISION,Heroic,Kez,Invoker,Slardar,Leshrac,Mirana,Monkey King,Bristleback,Magnus,Hoodwink,Shadow Demon,-11.441,1,1785,1727
+426200,8780302268,PGL Wallachia S8,South America Rejects,PARIVISION,Alchemist,Ember Spirit,Viper,Nyx Assassin,Enchantress,Kez,Sand King,Timbersaw,Lone Druid,Grimstroke,-6.484,1,1564,1785
+426200,8780381253,PGL Wallachia S8,PARIVISION,South America Rejects,Kez,Void Spirit,Beastmaster,Enchantress,Phoenix,Windranger,Queen of Pain,Bristleback,Nyx Assassin,Venomancer,-24.128,1,1785,1564
+426200,8780454747,PGL Wallachia S8,South America Rejects,PARIVISION,Necrophos,Ember Spirit,Dark Seer,Nyx Assassin,Enchantress,Kez,Pangolier,Largo,Keeper of the Light,Phoenix,6.069,0,1564,1785
+426178,8776543835,PGL Wallachia S8,Team Falcons,Team Yandex,Venomancer,Tiny,Queen of Pain,Tidehunter,Hoodwink,Alchemist,Invoker,Largo,Jakiro,Batrider,-16.943,1,1751,1786
+426178,8776664516,PGL Wallachia S8,Team Yandex,Team Falcons,Alchemist,Pangolier,Centaur Warrunner,Jakiro,Shadow Demon,Phoenix,Lone Druid,Sand King,Bristleback,Rubick,27.405,0,1786,1751
+426184,8777800049,PGL Wallachia S8,Team Spirit,Team Falcons,Terrorblade,Queen of Pain,Slardar,Techies,Treant Protector,Alchemist,Death Prophet,Timbersaw,Hoodwink,Enchantress,20.531,1,1713,1751
+426184,8777936470,PGL Wallachia S8,Team Falcons,Team Spirit,Alchemist,Primal Beast,Tidehunter,Rubick,Silencer,Tiny,Keeper of the Light,Bristleback,Techies,Phoenix,53.096,1,1751,1713
+426184,8778045350,PGL Wallachia S8,Team Falcons,Team Spirit,Weaver,Sand King,Bristleback,Hoodwink,Chen,Monkey King,Storm Spirit,Pangolier,Ringmaster,Techies,0.79,1,1751,1713
+426198,8780159415,PGL Wallachia S8,GamerLegion,Team Falcons,Alchemist,Beastmaster,Sand King,Techies,Chen,Weaver,Void Spirit,Bristleback,Hoodwink,Phoenix,-35.448,0,1554,1751
+426198,8780224945,PGL Wallachia S8,GamerLegion,Team Falcons,Lone Druid,Sand King,Doom,Rubick,Silencer,Tiny,Pangolier,Bristleback,Hoodwink,Phoenix,32.394,0,1554,1751
+426174,8776077999,PGL Wallachia S8,GamerLegion,Team Liquid,Viper,Queen of Pain,Tidehunter,Venomancer,Hoodwink,Death Prophet,Bristleback,Ember Spirit,Tusk,Lone Druid,-3.488,0,1554,1716
+426174,8776157596,PGL Wallachia S8,Team Liquid,GamerLegion,Luna,Ember Spirit,Pangolier,Rubick,Marci,Muerta,Storm Spirit,Beastmaster,Tusk,Phoenix,30.732,0,1716,1554
+426174,8776236178,PGL Wallachia S8,GamerLegion,Team Liquid,Muerta,Queen of Pain,Night Stalker,Hoodwink,Clockwerk,Tiny,Beastmaster,Underlord,Keeper of the Light,Grimstroke,-6.03,0,1554,1716
+426189,8778849893,PGL Wallachia S8,Team Liquid,Vici Gaming,Bristleback,Queen of Pain,Pangolier,Hoodwink,Oracle,Tiny,Ember Spirit,Night Stalker,Batrider,Ancient Apparition,-7.312,0,1716,1535
+426189,8778912772,PGL Wallachia S8,Vici Gaming,Team Liquid,Monkey King,Viper,Sand King,Leshrac,Enchantress,Kez,Beastmaster,Bristleback,Hoodwink,Venomancer,0.902,0,1535,1716
+426189,8778960929,PGL Wallachia S8,Team Liquid,Vici Gaming,Windranger,Void Spirit,Pangolier,Io,Techies,Tiny,Queen of Pain,Bristleback,Grimstroke,Phoenix,9.164,1,1716,1535
+426196,8780072726,PGL Wallachia S8,Team Liquid,Heroic,Kez,Nature's Prophet,Slardar,Io,Techies,Tiny,Viper,Enigma,Tusk,Phoenix,4.921,1,1716,1727
+426196,8780111494,PGL Wallachia S8,Heroic,Team Liquid,Alchemist,Bristleback,Undying,Lion,Venomancer,Tiny,Ember Spirit,Batrider,Rubick,Phoenix,3.195,0,1727,1716
+426179,8776583882,PGL Wallachia S8,Heroic,Tundra Esports,Tiny,Viper,Bristleback,Hoodwink,Enchantress,Largo,Spirit Breaker,Io,Beastmaster,Phantom Assassin,13.661,1,1727,1712
+426179,8776679266,PGL Wallachia S8,Tundra Esports,Heroic,Largo,Rubick,Treant Protector,Beastmaster,Muerta,Gyrocopter,Pangolier,Dark Seer,Tusk,Dawnbreaker,-8.149,1,1712,1727
+426179,8776815882,PGL Wallachia S8,Tundra Esports,Heroic,Largo,Marci,Io,Earthshaker,Gyrocopter,Tiny,Puck,Pangolier,Hoodwink,Ancient Apparition,1.176,0,1712,1727
+426204,8781318601,PGL Wallachia S8,GamerLegion,Heroic,Tiny,Storm Spirit,Underlord,Shadow Demon,Phoenix,Lifestealer,Beastmaster,Doom,Grimstroke,Zeus,2.786,0,1554,1727
+426204,8781366014,PGL Wallachia S8,Heroic,GamerLegion,Tiny,Sand King,Kunkka,Grimstroke,Rubick,Doom,Queen of Pain,Beastmaster,Tusk,Phoenix,-3.334,1,1727,1554
+426185,8777838108,PGL Wallachia S8,Team Yandex,South America Rejects,Beastmaster,Void Spirit,Bristleback,Hoodwink,Silencer,Necrophos,Kunkka,Slardar,Clockwerk,Phoenix,5.311,0,1786,1564
+426185,8777955132,PGL Wallachia S8,South America Rejects,Team Yandex,Tiny,Ember Spirit,Beastmaster,Hoodwink,Enchantress,Lone Druid,Queen of Pain,Centaur Warrunner,Tusk,Silencer,28.809,1,1564,1786
+426191,8779004984,PGL Wallachia S8,South America Rejects,Xtreme Gaming,Alchemist,Kunkka,Viper,Nyx Assassin,Batrider,Lone Druid,Void Spirit,Bristleback,Rubick,Enchantress,1.029,1,1564,1678
+426191,8779057857,PGL Wallachia S8,South America Rejects,Xtreme Gaming,Beastmaster,Kunkka,Doom,Grimstroke,Hoodwink,Lone Druid,Ember Spirit,Slardar,Techies,Treant Protector,-38.243,0,1564,1678
+426191,8779123262,PGL Wallachia S8,South America Rejects,Xtreme Gaming,Beastmaster,Death Prophet,Enigma,Clockwerk,Enchantress,Monkey King,Sand King,Underlord,Tusk,Crystal Maiden,-22.336,1,1564,1678
+426205,8781428124,PGL Wallachia S8,South America Rejects,MOUZ,Windranger,Kunkka,Doom,Grimstroke,Clockwerk,Tiny,Ember Spirit,Pangolier,Pudge,Phoenix,8.533,1,1564,1589
+426205,8781484100,PGL Wallachia S8,South America Rejects,MOUZ,Kez,Pangolier,Slardar,Grimstroke,Crystal Maiden,Alchemist,Viper,Largo,Hoodwink,Batrider,-4.002,0,1564,1589
+426205,8781560526,PGL Wallachia S8,MOUZ,South America Rejects,Ursa,Ember Spirit,Dark Seer,Tusk,Batrider,Doom,Kunkka,Enigma,Hoodwink,Crystal Maiden,20.319,0,1589,1564
+426173,8775954955,PGL Wallachia S8,Team Spirit,Vici Gaming,Monkey King,Invoker,Void Spirit,Hoodwink,Pugna,Muerta,Viper,Slardar,Rubick,Treant Protector,-19.04,0,1713,1535
+426173,8776009613,PGL Wallachia S8,Vici Gaming,Team Spirit,Windranger,Ember Spirit,Underlord,Rubick,Disruptor,Tiny,Queen of Pain,Largo,Batrider,Enchantress,33.051,0,1535,1713
+426173,8776094912,PGL Wallachia S8,Team Spirit,Vici Gaming,Terrorblade,Tiny,Tidehunter,Muerta,Hoodwink,Beastmaster,Viper,Doom,Techies,Ancient Apparition,6.425,1,1713,1535
+426188,8778849866,PGL Wallachia S8,GamerLegion,Team Spirit,Lone Druid,Huskar,Sand King,Grimstroke,Venomancer,Luna,Queen of Pain,Tidehunter,Rubick,Treant Protector,5.212,1,1554,1713
+426188,8778896415,PGL Wallachia S8,Team Spirit,GamerLegion,Muerta,Sand King,Largo,Hoodwink,Tusk,Tiny,Kez,Slardar,Rubick,Venomancer,42.295,0,1713,1554
+426197,8780072753,PGL Wallachia S8,Team Spirit,Natus Vincere,Alchemist,Beastmaster,Pangolier,Batrider,Silencer,Doom,Huskar,Underlord,Rubick,Phoenix,-25.829,0,1713,1678
+426197,8780111466,PGL Wallachia S8,Team Spirit,Natus Vincere,Lone Druid,Storm Spirit,Kunkka,Rubick,Silencer,Ursa,Sand King,Lycan,Shadow Demon,Grimstroke,-32.436,1,1713,1678
+426197,8780164509,PGL Wallachia S8,Natus Vincere,Team Spirit,Doom,Queen of Pain,Lycan,Rubick,Disruptor,Monkey King,Puck,Kunkka,Hoodwink,Silencer,25.633,0,1678,1713
+426206,8781669218,PGL Wallachia S8,Xtreme Gaming,Team Spirit,Tiny,Tinker,Tidehunter,Hoodwink,Phoenix,Lone Druid,Primal Beast,Timbersaw,Ringmaster,Silencer,36.248,0,1678,1713
+426206,8781808385,PGL Wallachia S8,Team Spirit,Xtreme Gaming,Faceless Void,Beastmaster,Batrider,Techies,Silencer,Phantom Lancer,Ember Spirit,Pangolier,Hoodwink,Phoenix,-5.029,1,1713,1678
+426183,8777652578,PGL Wallachia S8,GamerLegion,MOUZ,Necrophos,Beastmaster,Doom,Rubick,Venomancer,Tiny,Pangolier,Slardar,Io,Phoenix,1.769,1,1554,1589
+426183,8777738576,PGL Wallachia S8,GamerLegion,MOUZ,Muerta,Huskar,Slardar,Hoodwink,Phoenix,Windranger,Puck,Underlord,Rubick,Ringmaster,5.598,1,1554,1589
+426172,8775954888,PGL Wallachia S8,Xtreme Gaming,Natus Vincere,Monkey King,Ember Spirit,Magnus,Shadow Demon,Mirana,Tiny,Sand King,Lycan,Tusk,Grimstroke,40.492,1,1678,1678
+426172,8776019262,PGL Wallachia S8,Xtreme Gaming,Natus Vincere,Tiny,Ember Spirit,Doom,Batrider,Rubick,Medusa,Sand King,Mars,Hoodwink,Treant Protector,21.975,1,1678,1678
+426199,8780212309,PGL Wallachia S8,Vici Gaming,Xtreme Gaming,Alchemist,Monkey King,Beastmaster,Rubick,Dazzle,Phantom Assassin,Ember Spirit,Axe,Hoodwink,Warlock,-4.015,0,1535,1678
+426199,8780270320,PGL Wallachia S8,Xtreme Gaming,Vici Gaming,Faceless Void,Ember Spirit,Doom,Dark Willow,Venomancer,Windranger,Storm Spirit,Alchemist,Rubick,Io,19.067,1,1678,1535
+426195,8779491334,PGL Wallachia S8,MOUZ,Tundra Esports,Lone Druid,Ember Spirit,Timbersaw,Clockwerk,Venomancer,Tiny,Storm Spirit,Underlord,Tusk,Silencer,5.336,1,1589,1712
+426195,8779574003,PGL Wallachia S8,MOUZ,Tundra Esports,Alchemist,Storm Spirit,Tidehunter,Tusk,Jakiro,Lone Druid,Sand King,Timbersaw,Rubick,Grimstroke,-25.687,0,1589,1712
+426195,8779658823,PGL Wallachia S8,MOUZ,Tundra Esports,Medusa,Ember Spirit,Pangolier,Grimstroke,Techies,Lifestealer,Void Spirit,Doom,Rubick,Phoenix,16.262,1,1589,1712
+426181,8777439091,PGL Wallachia S8,Vici Gaming,Natus Vincere,Gyrocopter,Razor,Pangolier,Io,Disruptor,Doom,Underlord,Phoenix,Kez,Tusk,12.919,0,1535,1678
+426181,8777492128,PGL Wallachia S8,Natus Vincere,Vici Gaming,Gyrocopter,Pangolier,Bristleback,Hoodwink,Warlock,Monkey King,Storm Spirit,Beastmaster,Keeper of the Light,Dazzle,7.06,0,1678,1535
+426181,8777570720,PGL Wallachia S8,Vici Gaming,Natus Vincere,Tiny,Queen of Pain,Batrider,Earthshaker,Enchantress,Beastmaster,Ember Spirit,Centaur Warrunner,Keeper of the Light,Grimstroke,25.398,1,1535,1678
+426193,8779214847,PGL Wallachia S8,Team Yandex,Natus Vincere,Weaver,Death Prophet,Underlord,Hoodwink,Treant Protector,Monkey King,Lone Druid,Tidehunter,Shadow Demon,Grimstroke,40.002,1,1786,1678
+426193,8779297009,PGL Wallachia S8,Natus Vincere,Team Yandex,Ursa,Night Stalker,Sand King,Shadow Demon,Warlock,Lone Druid,Puck,Underlord,Muerta,Treant Protector,14.4,1,1678,1786
+426193,8779396380,PGL Wallachia S8,Natus Vincere,Team Yandex,Broodmother,Invoker,Slardar,Rubick,Venomancer,Terrorblade,Kunkka,Brewmaster,Hoodwink,Enchantress,-3.212,1,1678,1786
+426276,8782527726,PGL Wallachia S8,PARIVISION,South America Rejects,Meepo,Invoker,Beastmaster,Rubick,Pugna,Monkey King,Queen of Pain,Pangolier,Earthshaker,Ringmaster,-10.12,0,1785,1564
+426276,8782581053,PGL Wallachia S8,South America Rejects,PARIVISION,Monkey King,Pangolier,Night Stalker,Hoodwink,Ancient Apparition,Kez,Puck,Largo,Keeper of the Light,Jakiro,-1.093,0,1564,1785
+426276,8782625329,PGL Wallachia S8,PARIVISION,South America Rejects,Terrorblade,Void Spirit,Slardar,Keeper of the Light,Grimstroke,Windranger,Queen of Pain,Pangolier,Clockwerk,Enchantress,10.299,1,1785,1564
+426277,8782678248,PGL Wallachia S8,Aurora,Heroic,Tiny,Beastmaster,Centaur Warrunner,Shadow Demon,Enchantress,Weaver,Viper,Underlord,Rubick,Zeus,-24.969,1,1765,1727
+426277,8782750796,PGL Wallachia S8,Heroic,Aurora,Monkey King,Pangolier,Dawnbreaker,Shadow Shaman,Death Prophet,Ursa,Puck,Largo,Hoodwink,Jakiro,-10.754,0,1727,1765
+426278,8782870472,PGL Wallachia S8,Team Falcons,Team Liquid,Alchemist,Primal Beast,Monkey King,Hoodwink,Phoenix,Lone Druid,Storm Spirit,Underlord,Rubick,Oracle,38.41,0,1751,1716
+426278,8783006717,PGL Wallachia S8,Team Falcons,Team Liquid,Monkey King,Sand King,Tidehunter,Rubick,Silencer,Windranger,Queen of Pain,Pangolier,Hoodwink,Treant Protector,17.748,0,1751,1716
+426279,8783105237,PGL Wallachia S8,Team Spirit,BetBoom Team,Terrorblade,Tiny,Underlord,Ringmaster,Silencer,Lifestealer,Puck,Beastmaster,Windranger,Lich,8.317,0,1713,1741
+426279,8783198427,PGL Wallachia S8,BetBoom Team,Team Spirit,Muerta,Puck,Lycan,Rubick,Treant Protector,Luna,Void Spirit,Axe,Hoodwink,Silencer,-4.645,1,1741,1713
+426280,8784176993,PGL Wallachia S8,Aurora,PARIVISION,Faceless Void,Void Spirit,Pangolier,Hoodwink,Jakiro,Meepo,Puck,Tidehunter,Keeper of the Light,Phoenix,-28.117,0,1765,1785
+426280,8784255815,PGL Wallachia S8,PARIVISION,Aurora,Terrorblade,Ember Spirit,Bristleback,Keeper of the Light,Phoenix,Ursa,Puck,Largo,Rubick,Warlock,5.739,0,1785,1765
+426280,8784373796,PGL Wallachia S8,PARIVISION,Aurora,Medusa,Tiny,Night Stalker,Rubick,Clockwerk,Windranger,Puck,Beastmaster,Hoodwink,Venomancer,7.467,0,1785,1765
+426281,8784508335,PGL Wallachia S8,Team Liquid,BetBoom Team,Tiny,Queen of Pain,Dawnbreaker,Tusk,Phoenix,Lifestealer,Ember Spirit,Timbersaw,Rubick,Lich,-29.794,1,1716,1741
+426281,8784597508,PGL Wallachia S8,BetBoom Team,Team Liquid,Kez,Queen of Pain,Tidehunter,Windranger,Winter Wyvern,Alchemist,Huskar,Largo,Lion,Oracle,-47.755,1,1741,1716
+426281,8784700248,PGL Wallachia S8,Team Liquid,BetBoom Team,Tiny,Void Spirit,Dawnbreaker,Lion,Phoenix,Kez,Queen of Pain,Tidehunter,Rubick,Winter Wyvern,-19.024,0,1716,1741
+426282,8785561247,PGL Wallachia S8,Aurora,BetBoom Team,Tiny,Queen of Pain,Mars,Lion,Phoenix,Monkey King,Pangolier,Dawnbreaker,Windranger,Oracle,-9.62,0,1765,1741
+426282,8785712176,PGL Wallachia S8,BetBoom Team,Aurora,Faceless Void,Puck,Bristleback,Hoodwink,Silencer,Tiny,Void Spirit,Mars,Rubick,Warlock,-14.656,0,1741,1765
+426282,8785812275,PGL Wallachia S8,BetBoom Team,Aurora,Monkey King,Huskar,Batrider,Hoodwink,Oracle,Ursa,Puck,Mars,Techies,Warlock,-16.299,1,1741,1765
+426283,8783810675,PGL Wallachia S8,South America Rejects,Heroic,Monkey King,Pangolier,Axe,Hoodwink,Enchantress,Muerta,Viper,Mars,Tusk,Rubick,23.876,1,1564,1727
+426283,8783863589,PGL Wallachia S8,South America Rejects,Heroic,Kez,Pangolier,Brewmaster,Hoodwink,Enchantress,Bloodseeker,Viper,Tidehunter,Tusk,Rubick,-14.396,0,1564,1727
+426283,8783919534,PGL Wallachia S8,South America Rejects,Heroic,Monkey King,Queen of Pain,Primal Beast,Lion,Treant Protector,Lifestealer,Pangolier,Brewmaster,Hoodwink,Rubick,47.402,1,1564,1727
+426284,8783980542,PGL Wallachia S8,Team Falcons,Team Spirit,Tiny,Pangolier,Doom,Hoodwink,Enchantress,Monkey King,Puck,Underlord,Rubick,Bane,-13.804,1,1751,1713
+426284,8784047386,PGL Wallachia S8,Team Spirit,Team Falcons,Monkey King,Queen of Pain,Primal Beast,Grimstroke,Phoenix,Tiny,Pangolier,Doom,Hoodwink,Mirana,-2.347,0,1713,1751
+426285,8785399798,PGL Wallachia S8,Team Liquid,South America Rejects,Queen of Pain,Beastmaster,Pangolier,Rubick,Phoenix,Tiny,Kunkka,Viper,Tusk,Ringmaster,2.004,1,1716,1564
+426285,8785463098,PGL Wallachia S8,South America Rejects,Team Liquid,Kez,Viper,Slardar,Shadow Demon,Phoenix,Windranger,Queen of Pain,Underlord,Hoodwink,Tusk,-27.275,0,1564,1716
+426286,8785243904,PGL Wallachia S8,PARIVISION,Team Falcons,Monkey King,Queen of Pain,Doom,Ringmaster,Enchantress,Alchemist,Beastmaster,Viper,Rubick,Phoenix,1.956,0,1785,1751
+426286,8785317017,PGL Wallachia S8,Team Falcons,PARIVISION,Tiny,Void Spirit,Doom,Rubick,Silencer,Lone Druid,Queen of Pain,Necrophos,Monkey King,Phoenix,20.451,1,1751,1785
+426287,8785918300,PGL Wallachia S8,Team Falcons,Team Liquid,Tiny,Batrider,Dawnbreaker,Clockwerk,Silencer,Nature's Prophet,Puck,Pangolier,Hoodwink,Rubick,6.459,1,1751,1716
+426287,8786038067,PGL Wallachia S8,Team Liquid,Team Falcons,Kez,Queen of Pain,Batrider,Io,Techies,Tiny,Ember Spirit,Bristleback,Hoodwink,Phoenix,7.828,1,1716,1751
+426287,8786127499,PGL Wallachia S8,Team Falcons,Team Liquid,Tiny,Sand King,Doom,Rubick,Silencer,Monkey King,Queen of Pain,Batrider,Io,Oracle,-17.655,1,1751,1716
+426288,8786827560,PGL Wallachia S8,Team Falcons,Aurora,Wraith King,Pangolier,Bristleback,Batrider,Silencer,Lone Druid,Storm Spirit,Largo,Lion,Warlock,0.786,0,1751,1765
+426288,8786902529,PGL Wallachia S8,Aurora,Team Falcons,Faceless Void,Puck,Largo,Rubick,Venomancer,Kez,Batrider,Axe,Hoodwink,Silencer,26.062,1,1765,1751
+426289,8787054928,PGL Wallachia S8,BetBoom Team,Aurora,Muerta,Pangolier,Enigma,Windranger,Tusk,Faceless Void,Queen of Pain,Largo,Hoodwink,Warlock,26.028,1,1741,1765
+426289,8787185127,PGL Wallachia S8,Aurora,BetBoom Team,Doom,Queen of Pain,Mars,Lion,Warlock,Monkey King,Pangolier,Tidehunter,Ringmaster,Silencer,21.484,0,1765,1741
+426289,8787299097,PGL Wallachia S8,BetBoom Team,Aurora,Muerta,Puck,Largo,Windranger,Tusk,Tiny,Ember Spirit,Underlord,Hoodwink,Warlock,15.003,1,1741,1765
+426528,8813287573,DreamLeague S29,Team Spirit,Team Falcons,Alchemist,Void Spirit,Largo,Tusk,Grimstroke,Weaver,Puck,Doom,Rubick,Silencer,15.471,1,1713,1751
+426528,8813398413,DreamLeague S29,Team Falcons,Team Spirit,Windranger,Pangolier,Timbersaw,Lion,Venomancer,Terrorblade,Storm Spirit,Axe,Clockwerk,Grimstroke,2.885,1,1751,1713
+426528,8813536582,DreamLeague S29,Team Spirit,Team Falcons,Kez,Tinker,Primal Beast,Hoodwink,Rubick,Tiny,Pangolier,Timbersaw,Lion,Ringmaster,40.746,0,1713,1751
+426518,8812138635,DreamLeague S29,Team Falcons,Team Liquid,Ursa,Pangolier,Mars,Rubick,Chen,Shadow Fiend,Void Spirit,Centaur Warrunner,Hoodwink,Clockwerk,89.527,1,1751,1716
+426518,8812258249,DreamLeague S29,Team Falcons,Team Liquid,Tiny,Puck,Viper,Largo,Lich,Muerta,Kunkka,Dawnbreaker,Rubick,Treant Protector,18.418,1,1751,1716
+426527,8809656567,DreamLeague S29,Aurora,Team Falcons,Ursa,Pangolier,Dawnbreaker,Rubick,Phoenix,Alchemist,Primal Beast,Razor,Clockwerk,Lich,-25.768,0,1765,1751
+426527,8809747666,DreamLeague S29,Team Falcons,Aurora,Luna,Monkey King,Doom,Clockwerk,Lich,Nature's Prophet,Queen of Pain,Mars,Rubick,Jakiro,-20.759,1,1751,1765
+426513,8811618995,DreamLeague S29,Vici Gaming,Team Falcons,Drow Ranger,Viper,Beastmaster,Clockwerk,Phoenix,Lone Druid,Monkey King,Timbersaw,Lion,Venomancer,-24.356,0,1535,1751
+426513,8811687114,DreamLeague S29,Team Falcons,Vici Gaming,Tiny,Zeus,Doom,Hoodwink,Lich,Kez,Sniper,Mars,Windranger,Phoenix,-10.146,1,1751,1535
+426525,8810614945,DreamLeague S29,Heroic,Team Falcons,Ursa,Ember Spirit,Timbersaw,Clockwerk,Rubick,Windranger,Pangolier,Razor,Lion,Lich,29.453,0,1727,1751
+426525,8810753165,DreamLeague S29,Heroic,Team Falcons,Terrorblade,Keeper of the Light,Kunkka,Hoodwink,Clockwerk,Lifestealer,Slardar,Underlord,Rubick,Lich,-3.883,0,1727,1751
+426522,8814475396,DreamLeague S29,GamerLegion,Team Falcons,Lone Druid,Void Spirit,Largo,Grimstroke,Venomancer,Ursa,Pangolier,Timbersaw,Clockwerk,Winter Wyvern,20.004,1,1554,1751
+426522,8814561483,DreamLeague S29,Team Falcons,GamerLegion,Luna,Pangolier,Timbersaw,Clockwerk,Silencer,Clinkz,Puck,Lycan,Grimstroke,Venomancer,-30.036,1,1751,1554
+426522,8814673909,DreamLeague S29,Team Falcons,GamerLegion,Luna,Pangolier,Mars,Clockwerk,Lich,Muerta,Puck,Lycan,Rubick,Venomancer,-13.603,1,1751,1554
+426517,8809696561,DreamLeague S29,Team Liquid,Team Spirit,Kez,Ember Spirit,Tidehunter,Techies,Winter Wyvern,Terrorblade,Storm Spirit,Axe,Rubick,Nature's Prophet,31.477,0,1716,1713
+426517,8809802771,DreamLeague S29,Team Spirit,Team Liquid,Phantom Lancer,Tiny,Tidehunter,Batrider,Hoodwink,Kez,Storm Spirit,Doom,Techies,Clockwerk,-3.335,0,1713,1716
+426517,8809888784,DreamLeague S29,Team Liquid,Team Spirit,Muerta,Puck,Underlord,Rubick,Treant Protector,Faceless Void,Huskar,Death Prophet,Clockwerk,Phoenix,2.677,0,1716,1713
+426526,8810600432,DreamLeague S29,Team Spirit,Aurora,Kez,Storm Spirit,Largo,Techies,Hoodwink,Doom,Ember Spirit,Magnus,Clockwerk,Silencer,-18.865,1,1713,1765
+426526,8810706519,DreamLeague S29,Aurora,Team Spirit,Faceless Void,Pangolier,Centaur Warrunner,Rubick,Phoenix,Alchemist,Primal Beast,Doom,Dark Willow,Grimstroke,-43.814,0,1765,1713
+426512,8809159511,DreamLeague S29,Vici Gaming,Team Spirit,Kez,Beastmaster,Bristleback,Hoodwink,Shadow Demon,Alchemist,Queen of Pain,Primal Beast,Clockwerk,Grimstroke,-22.02,0,1535,1713
+426512,8809244962,DreamLeague S29,Team Spirit,Vici Gaming,Alchemist,Queen of Pain,Legion Commander,Hoodwink,Enchantress,Windranger,Ember Spirit,Timbersaw,Rubick,Silencer,-25.837,1,1713,1535
+426524,8814473986,DreamLeague S29,Team Spirit,Heroic,Juggernaut,Zeus,Slardar,Hoodwink,Ringmaster,Ursa,Snapfire,Pangolier,Techies,Crystal Maiden,23.764,1,1713,1727
+426524,8814549253,DreamLeague S29,Heroic,Team Spirit,Meepo,Puck,Bristleback,Hoodwink,Crystal Maiden,Tiny,Slardar,Pangolier,Techies,Ringmaster,-15.784,0,1727,1713
+426521,8811618989,DreamLeague S29,Team Spirit,GamerLegion,Tiny,Storm Spirit,Largo,Hoodwink,Rubick,Kez,Ember Spirit,Doom,Techies,Winter Wyvern,-12.035,1,1713,1554
+426521,8811706161,DreamLeague S29,GamerLegion,Team Spirit,Luna,Storm Spirit,Dawnbreaker,Techies,Phoenix,Nature's Prophet,Puck,Largo,Rubick,Treant Protector,-7.598,0,1554,1713
+426516,8809166456,DreamLeague S29,Aurora,Team Liquid,Tiny,Puck,Magnus,Lion,Phoenix,Shadow Fiend,Void Spirit,Pangolier,Io,Clockwerk,-13.641,1,1765,1716
+426516,8809227928,DreamLeague S29,Team Liquid,Aurora,Luna,Pangolier,Slardar,Techies,Clockwerk,Windranger,Storm Spirit,Largo,Hoodwink,Oracle,-4.139,1,1716,1765
+426516,8809303579,DreamLeague S29,Aurora,Team Liquid,Windranger,Storm Spirit,Underlord,Rubick,Oracle,Luna,Pangolier,Slardar,Hoodwink,Clockwerk,5.299,0,1765,1716
+426508,8814473655,DreamLeague S29,Vici Gaming,Team Liquid,Terrorblade,Ember Spirit,Doom,Hoodwink,Lich,Nature's Prophet,Storm Spirit,Slardar,Rubick,Largo,26.968,1,1535,1716
+426508,8814554021,DreamLeague S29,Vici Gaming,Team Liquid,Windranger,Puck,Batrider,Io,Venomancer,Tiny,Void Spirit,Doom,Techies,Oracle,-9.381,0,1535,1716
+426508,8814642533,DreamLeague S29,Vici Gaming,Team Liquid,Alchemist,Void Spirit,Primal Beast,Windranger,Lich,Luna,Puck,Pangolier,Techies,Elder Titan,22.154,0,1535,1716
+426515,8813239365,DreamLeague S29,Heroic,Team Liquid,Faceless Void,Queen of Pain,Tidehunter,Hoodwink,Winter Wyvern,Kez,Ember Spirit,Doom,Batrider,Lich,-3.596,0,1727,1716
+426515,8813352678,DreamLeague S29,Team Liquid,Heroic,Tiny,Puck,Doom,Rubick,Silencer,Monkey King,Pangolier,Timbersaw,Lion,Winter Wyvern,23.219,1,1716,1727
+426514,8810642364,DreamLeague S29,GamerLegion,Team Liquid,Luna,Storm Spirit,Doom,Rubick,Winter Wyvern,Kez,Pangolier,Centaur Warrunner,Hoodwink,Phoenix,4.391,0,1554,1716
+426514,8810792178,DreamLeague S29,Team Liquid,GamerLegion,Troll Warlord,Storm Spirit,Dawnbreaker,Batrider,Oracle,Faceless Void,Pangolier,Lycan,Snapfire,Nature's Prophet,-17.49,1,1716,1554
+426511,8813240600,DreamLeague S29,Aurora,Vici Gaming,Ursa,Queen of Pain,Doom,Clockwerk,Silencer,Drow Ranger,Storm Spirit,Death Prophet,Earthshaker,Phoenix,18.615,1,1765,1535
+426511,8813355676,DreamLeague S29,Vici Gaming,Aurora,Muerta,Slark,Axe,Io,Lich,Ursa,Ember Spirit,Slardar,Hoodwink,Oracle,32.087,1,1535,1765
+426511,8813453376,DreamLeague S29,Vici Gaming,Aurora,Medusa,Beastmaster,Bristleback,Nyx Assassin,Lich,Ursa,Queen of Pain,Doom,Lion,Enchantress,7.062,0,1535,1765
+426523,8811620119,DreamLeague S29,Aurora,Heroic,Tiny,Windranger,Doom,Hoodwink,Venomancer,Alchemist,Primal Beast,Viper,Techies,Zeus,-13.837,1,1765,1727
+426523,8811680490,DreamLeague S29,Heroic,Aurora,Alchemist,Ember Spirit,Primal Beast,Grimstroke,Rubick,Windranger,Puck,Tidehunter,Hoodwink,Warlock,14.48,0,1727,1765
+426520,8812155277,DreamLeague S29,Aurora,GamerLegion,Doom,Pangolier,Timbersaw,Lion,Enchantress,Drow Ranger,Ember Spirit,Night Stalker,Hoodwink,Winter Wyvern,-20.771,1,1765,1554
+426520,8812263063,DreamLeague S29,Aurora,GamerLegion,Windranger,Storm Spirit,Largo,Lion,Warlock,Drow Ranger,Ember Spirit,Doom,Hoodwink,Phoenix,-15.155,1,1765,1554
+426510,8812138607,DreamLeague S29,Vici Gaming,Heroic,Tiny,Pangolier,Beastmaster,Keeper of the Light,Phoenix,Muerta,Bristleback,Tidehunter,Rubick,Treant Protector,6.556,1,1535,1727
+426510,8812274718,DreamLeague S29,Heroic,Vici Gaming,Lifestealer,Slardar,Timbersaw,Techies,Lich,Drow Ranger,Queen of Pain,Axe,Windranger,Treant Protector,-6.966,0,1727,1535
+426509,8809655926,DreamLeague S29,Vici Gaming,GamerLegion,Ursa,Death Prophet,Beastmaster,Clockwerk,Winter Wyvern,Drow Ranger,Storm Spirit,Slardar,Shadow Demon,Phoenix,-2.607,1,1535,1554
+426509,8809726019,DreamLeague S29,GamerLegion,Vici Gaming,Faceless Void,Shadow Fiend,Axe,Hoodwink,Winter Wyvern,Muerta,Storm Spirit,Batrider,Earthshaker,Treant Protector,1.965,0,1554,1535
+426519,8809158915,DreamLeague S29,GamerLegion,Heroic,Tiny,Queen of Pain,Slardar,Rubick,Nature's Prophet,Kez,Storm Spirit,Timbersaw,Clockwerk,Winter Wyvern,-23.448,0,1554,1727
+426519,8809246462,DreamLeague S29,Heroic,GamerLegion,Alchemist,Huskar,Tidehunter,Rubick,Crystal Maiden,Chaos Knight,Sniper,Lycan,Spirit Breaker,Venomancer,24.555,1,1727,1554
+426479,8811838048,DreamLeague S29,PARIVISION,Natus Vincere,Lone Druid,Storm Spirit,Brewmaster,Huskar,Techies,Terrorblade,Invoker,Axe,Clockwerk,Shadow Demon,-7.844,1,1785,1678
+426479,8811941658,DreamLeague S29,PARIVISION,Natus Vincere,Muerta,Pangolier,Axe,Nyx Assassin,Winter Wyvern,Ursa,Void Spirit,Slardar,Hoodwink,Silencer,-2.002,1,1785,1678
+426473,8810894092,DreamLeague S29,Natus Vincere,BetBoom Team,Ursa,Kez,Axe,Shadow Demon,Phoenix,Lifestealer,Snapfire,Mars,Hoodwink,Winter Wyvern,-21.215,1,1678,1741
+426473,8810990695,DreamLeague S29,BetBoom Team,Natus Vincere,Necrophos,Storm Spirit,Dawnbreaker,Hoodwink,Winter Wyvern,Faceless Void,Keeper of the Light,Axe,Lion,Phoenix,-18.161,0,1741,1678
+426477,8813551147,DreamLeague S29,Natus Vincere,Tundra Esports,Ursa,Puck,Centaur Warrunner,Hoodwink,Snapfire,Windranger,Void Spirit,Timbersaw,Tusk,Phoenix,-13.986,1,1678,1712
+426477,8813650766,DreamLeague S29,Tundra Esports,Natus Vincere,Templar Assassin,Puck,Largo,Hoodwink,Silencer,Broodmother,Tiny,Axe,Rubick,Phoenix,-15.294,1,1712,1678
+426477,8813745846,DreamLeague S29,Tundra Esports,Natus Vincere,Templar Assassin,Beastmaster,Brewmaster,Hoodwink,Phoenix,Monkey King,Pangolier,Magnus,Shadow Demon,Venomancer,17.893,0,1712,1678
+426476,8812989097,DreamLeague S29,Natus Vincere,PlayTime,Terrorblade,Monkey King,Underlord,Rubick,Venomancer,Alchemist,Pangolier,Largo,Marci,Batrider,18.303,1,1678,1564
+426476,8813051930,DreamLeague S29,PlayTime,Natus Vincere,Beastmaster,Pangolier,Slardar,Skywrath Mage,Techies,Windranger,Shadow Fiend,Axe,Shadow Demon,Phoenix,-19.205,0,1564,1678
+426478,8814800807,DreamLeague S29,Xtreme Gaming,Natus Vincere,Drow Ranger,Storm Spirit,Dawnbreaker,Techies,Phoenix,Doom,Kez,Centaur Warrunner,Rubick,Shadow Demon,-16.956,0,1678,1678
+426478,8814932055,DreamLeague S29,Xtreme Gaming,Natus Vincere,Kez,Storm Spirit,Largo,Hoodwink,Enchantress,Faceless Void,Invoker,Underlord,Rubick,Venomancer,10.143,0,1678,1678
+426475,8809385333,DreamLeague S29,Nigma Galaxy,Natus Vincere,Kez,Puck,Viper,Rubick,Io,Ursa,Night Stalker,Axe,Clockwerk,Silencer,12.678,0,1623,1678
+426475,8809490207,DreamLeague S29,Nigma Galaxy,Natus Vincere,Tiny,Viper,Bristleback,Hoodwink,Winter Wyvern,Necrophos,Kez,Axe,Lion,Phoenix,5.039,0,1623,1678
+426474,8810373970,DreamLeague S29,Rekonix,Natus Vincere,Naga Siren,Puck,Underlord,Rubick,Silencer,Monkey King,Night Stalker,Bristleback,Hoodwink,Enchantress,22.902,1,1536,1678
+426474,8810441572,DreamLeague S29,Rekonix,Natus Vincere,Faceless Void,Puck,Centaur Warrunner,Batrider,Phoenix,Windranger,Void Spirit,Underlord,Rubick,Oracle,-21.203,0,1536,1678
+426474,8810508497,DreamLeague S29,Rekonix,Natus Vincere,Tiny,Keeper of the Light,Slardar,Rubick,Enchantress,Windranger,Void Spirit,Axe,Tusk,Shadow Demon,-7.508,0,1536,1678
+426485,8810373967,DreamLeague S29,PARIVISION,BetBoom Team,Necrophos,Pangolier,Dawnbreaker,Enchantress,Techies,Alchemist,Void Spirit,Axe,Windranger,Crystal Maiden,-17.573,1,1785,1741
+426485,8810429061,DreamLeague S29,PARIVISION,BetBoom Team,Storm Spirit,Sniper,Dawnbreaker,Enchantress,Grimstroke,Monkey King,Huskar,Pangolier,Windranger,Winter Wyvern,-8.176,0,1785,1741
+426485,8810506148,DreamLeague S29,PARIVISION,BetBoom Team,Terrorblade,Ember Spirit,Largo,Keeper of the Light,Hoodwink,Alchemist,Pangolier,Tidehunter,Ringmaster,Silencer,9.464,1,1785,1741
+426499,8809412954,DreamLeague S29,PARIVISION,Tundra Esports,Tiny,Storm Spirit,Underlord,Keeper of the Light,Snapfire,Lone Druid,Void Spirit,Batrider,Clockwerk,Lich,-29.271,1,1785,1712
+426499,8809504168,DreamLeague S29,PARIVISION,Tundra Esports,Tiny,Storm Spirit,Largo,Rubick,Snapfire,Doom,Invoker,Tidehunter,Clockwerk,Phoenix,-2.729,0,1785,1712
+426499,8809600367,DreamLeague S29,PARIVISION,Tundra Esports,Phantom Lancer,Pangolier,Dawnbreaker,Rubick,Enchantress,Doom,Invoker,Tidehunter,Shadow Shaman,Techies,-5.355,1,1785,1712
+426497,8813604844,DreamLeague S29,PARIVISION,PlayTime,Drow Ranger,Puck,Slardar,Nyx Assassin,Techies,Doom,Pangolier,Axe,Windranger,Enchantress,40.644,0,1785,1564
+426497,8813707883,DreamLeague S29,PlayTime,PARIVISION,Alchemist,Pangolier,Axe,Skywrath Mage,Phoenix,Tiny,Ember Spirit,Dawnbreaker,Keeper of the Light,Winter Wyvern,6.262,0,1564,1785
+426497,8813802531,DreamLeague S29,PlayTime,PARIVISION,Necrophos,Kunkka,Beastmaster,Nyx Assassin,Enchantress,Lone Druid,Storm Spirit,Dawnbreaker,Clockwerk,Winter Wyvern,28.13,1,1564,1785
+426500,8810894235,DreamLeague S29,PARIVISION,Xtreme Gaming,Monkey King,Queen of Pain,Beastmaster,Rubick,Winter Wyvern,Lone Druid,Sand King,Timbersaw,Hoodwink,Lich,-16.876,0,1785,1678
+426500,8810989536,DreamLeague S29,PARIVISION,Xtreme Gaming,Tiny,Huskar,Dawnbreaker,Rubick,Winter Wyvern,Lone Druid,Puck,Bristleback,Techies,Lich,-16.724,1,1785,1678
+426500,8811095968,DreamLeague S29,PARIVISION,Xtreme Gaming,Muerta,Ember Spirit,Beastmaster,Nyx Assassin,Clockwerk,Phantom Assassin,Storm Spirit,Slardar,Rubick,Phoenix,15.137,1,1785,1678
+426494,8812989027,DreamLeague S29,Nigma Galaxy,PARIVISION,Luna,Storm Spirit,Largo,Shadow Shaman,Io,Kez,Huskar,Axe,Clockwerk,Winter Wyvern,-17.179,0,1623,1785
+426494,8813055101,DreamLeague S29,PARIVISION,Nigma Galaxy,Kez,Ember Spirit,Axe,Clockwerk,Grimstroke,Gyrocopter,Puck,Largo,Techies,Io,-1.176,1,1785,1623
+426490,8814748706,DreamLeague S29,PARIVISION,Rekonix,Tiny,Pangolier,Underlord,Keeper of the Light,Grimstroke,Lone Druid,Ember Spirit,Dawnbreaker,Lion,Lich,34.936,1,1785,1536
+426490,8814858474,DreamLeague S29,Rekonix,PARIVISION,Kez,Queen of Pain,Primal Beast,Clockwerk,Warlock,Muerta,Ember Spirit,Slardar,Enchantress,Phoenix,-25.727,1,1536,1785
+426490,8814994202,DreamLeague S29,Rekonix,PARIVISION,Necrophos,Pangolier,Death Prophet,Lion,Silencer,Kez,Invoker,Axe,Monkey King,Grimstroke,-2.587,0,1536,1785
+426483,8812989544,DreamLeague S29,Tundra Esports,BetBoom Team,Kez,Invoker,Timbersaw,Tusk,Phoenix,Luna,Snapfire,Tidehunter,Rubick,Lich,17.442,1,1712,1741
+426483,8813075789,DreamLeague S29,BetBoom Team,Tundra Esports,Muerta,Zeus,Tidehunter,Windranger,Tusk,Kez,Snapfire,Doom,Hoodwink,Warlock,15.954,1,1741,1712
+426483,8813156153,DreamLeague S29,Tundra Esports,BetBoom Team,Windranger,Tinker,Lycan,Hoodwink,Phoenix,Dawnbreaker,Snapfire,Largo,Shadow Demon,Tusk,-24.412,1,1712,1741
+426482,8811845697,DreamLeague S29,BetBoom Team,PlayTime,Tiny,Pangolier,Magnus,Windranger,Lich,Doom,Ember Spirit,Underlord,Hoodwink,Enchantress,-11.569,0,1741,1564
+426482,8811958377,DreamLeague S29,PlayTime,BetBoom Team,Tiny,Ember Spirit,Underlord,Hoodwink,Enchantress,Kez,Snapfire,Pangolier,Windranger,Winter Wyvern,-27.361,0,1564,1741
+426482,8812041728,DreamLeague S29,BetBoom Team,PlayTime,Kez,Puck,Largo,Hoodwink,Silencer,Doom,Pangolier,Axe,Skywrath Mage,Phoenix,-0.786,1,1741,1564
+426484,8813653439,DreamLeague S29,BetBoom Team,Xtreme Gaming,Kez,Storm Spirit,Underlord,Rubick,Bane,Tiny,Pangolier,Doom,Hoodwink,Phoenix,10.252,1,1741,1678
+426484,8813775647,DreamLeague S29,Xtreme Gaming,BetBoom Team,Phantom Lancer,Pangolier,Timbersaw,Hoodwink,Lich,Kez,Snapfire,Primal Beast,Rubick,Bane,-25.912,0,1678,1741
+426481,8814771003,DreamLeague S29,Nigma Galaxy,BetBoom Team,Terrorblade,Pangolier,Axe,Rubick,Techies,Kez,Snapfire,Beastmaster,Keeper of the Light,Bane,12.537,0,1623,1741
+426481,8814944245,DreamLeague S29,Nigma Galaxy,BetBoom Team,Medusa,Pangolier,Centaur Warrunner,Snapfire,Techies,Muerta,Void Spirit,Beastmaster,Keeper of the Light,Tusk,19.27,0,1623,1741
+426480,8809373469,DreamLeague S29,Rekonix,BetBoom Team,Kez,Primal Beast,Timbersaw,Nyx Assassin,Warlock,Tiny,Storm Spirit,Tidehunter,Rubick,Winter Wyvern,34.854,0,1536,1741
+426480,8809470214,DreamLeague S29,Rekonix,BetBoom Team,Terrorblade,Ember Spirit,Largo,Hoodwink,Silencer,Lifestealer,Monkey King,Lycan,Rubick,Lich,5.802,0,1536,1741
+426495,8814775838,DreamLeague S29,PlayTime,Tundra Esports,Windranger,Ember Spirit,Doom,Nyx Assassin,Silencer,Ursa,Invoker,Batrider,Lion,Phoenix,15.219,1,1564,1712
+426495,8814885502,DreamLeague S29,Tundra Esports,PlayTime,Windranger,Puck,Tidehunter,Hoodwink,Tusk,Muerta,Viper,Underlord,Rubick,Batrider,-9.798,1,1712,1564
+426495,8815026096,DreamLeague S29,PlayTime,Tundra Esports,Windranger,Kunkka,Tidehunter,Hoodwink,Enchantress,Kez,Storm Spirit,Timbersaw,Clockwerk,Techies,-14.338,0,1564,1712
+426498,8810373959,DreamLeague S29,Xtreme Gaming,Tundra Esports,Drow Ranger,Storm Spirit,Doom,Hoodwink,Phoenix,Kez,Ember Spirit,Brewmaster,Rubick,Techies,31.009,1,1678,1712
+426498,8810452708,DreamLeague S29,Tundra Esports,Xtreme Gaming,Muerta,Invoker,Largo,Rubick,Lich,Kez,Storm Spirit,Brewmaster,Techies,Enchantress,-18.279,0,1712,1678
+426492,8810895940,DreamLeague S29,Nigma Galaxy,Tundra Esports,Templar Assassin,Puck,Slardar,Hoodwink,Zeus,Kez,Ember Spirit,Doom,Lion,Techies,17.374,0,1623,1712
+426492,8810991986,DreamLeague S29,Nigma Galaxy,Tundra Esports,Tiny,Pangolier,Tidehunter,Hoodwink,Silencer,Kez,Void Spirit,Largo,Lion,Techies,-0.248,1,1623,1712
+426492,8811075585,DreamLeague S29,Tundra Esports,Nigma Galaxy,Windranger,Invoker,Largo,Tusk,Techies,Tiny,Void Spirit,Magnus,Hoodwink,Phoenix,-0.883,1,1712,1623
+426488,8811839782,DreamLeague S29,Tundra Esports,Rekonix,Beastmaster,Storm Spirit,Timbersaw,Rubick,Techies,Luna,Queen of Pain,Kunkka,Hoodwink,Enchantress,13.203,0,1712,1536
+426488,8811974004,DreamLeague S29,Rekonix,Tundra Esports,Naga Siren,Puck,Kunkka,Rubick,Venomancer,Monkey King,Void Spirit,Beastmaster,Tusk,Silencer,25.014,1,1536,1712
+426496,8809536007,DreamLeague S29,PlayTime,Xtreme Gaming,Shadow Fiend,Viper,Primal Beast,Rubick,Treant Protector,Drow Ranger,Pangolier,Axe,Techies,Phoenix,19.018,0,1564,1678
+426496,8809634682,DreamLeague S29,Xtreme Gaming,PlayTime,Drow Ranger,Storm Spirit,Underlord,Hoodwink,Clockwerk,Monkey King,Ember Spirit,Slardar,Dark Willow,Techies,29.279,1,1678,1564
+426491,8810373935,DreamLeague S29,PlayTime,Nigma Galaxy,Kez,Kunkka,Doom,Grimstroke,Winter Wyvern,Muerta,Pangolier,Axe,Windranger,Phoenix,-13.366,1,1564,1623
+426491,8810453731,DreamLeague S29,Nigma Galaxy,PlayTime,Terrorblade,Lycan,Axe,Rubick,Keeper of the Light,Necrophos,Viper,Tidehunter,Nyx Assassin,Hoodwink,-6.533,0,1623,1564
+426487,8810894132,DreamLeague S29,Rekonix,PlayTime,Necrophos,Ember Spirit,Pangolier,Muerta,Venomancer,Tiny,Storm Spirit,Axe,Rubick,Grimstroke,-11.047,0,1536,1564
+426487,8811000876,DreamLeague S29,Rekonix,PlayTime,Terrorblade,Storm Spirit,Slardar,Rubick,Venomancer,Monkey King,Ember Spirit,Doom,Hoodwink,Enchantress,-10.364,0,1536,1564
+426493,8811838021,DreamLeague S29,Nigma Galaxy,Xtreme Gaming,Lone Druid,Pangolier,Largo,Nyx Assassin,Phoenix,Kez,Puck,Underlord,Rubick,Venomancer,35.641,1,1623,1678
+426493,8811930872,DreamLeague S29,Nigma Galaxy,Xtreme Gaming,Shadow Fiend,Void Spirit,Doom,Shadow Shaman,Io,Clinkz,Puck,Timbersaw,Techies,Winter Wyvern,16.269,1,1623,1678
+426489,8812990272,DreamLeague S29,Xtreme Gaming,Rekonix,Faceless Void,Pangolier,Dawnbreaker,Nyx Assassin,Lich,Sven,Puck,Axe,Rubick,Phoenix,-10.31,1,1678,1536
+426489,8813059358,DreamLeague S29,Rekonix,Xtreme Gaming,Tiny,Puck,Underlord,Rubick,Grimstroke,Alchemist,Pangolier,Dawnbreaker,Lion,Lich,-14.388,0,1536,1678
+426486,8813556518,DreamLeague S29,Rekonix,Nigma Galaxy,Kez,Puck,Dawnbreaker,Hoodwink,Warlock,Monkey King,Lycan,Axe,Rubick,Phoenix,15.741,0,1536,1623
+426486,8813657190,DreamLeague S29,Nigma Galaxy,Rekonix,Muerta,Largo,Tidehunter,Hoodwink,Phoenix,Mirana,Ember Spirit,Slardar,Windranger,Lich,18.832,1,1623,1536
+426559,8815854223,DreamLeague S29,PlayTime,Tundra Esports,Shadow Fiend,Queen of Pain,Beastmaster,Tusk,Silencer,Phantom Assassin,Storm Spirit,Largo,Hoodwink,Lich,24.769,0,1564,1712
+426560,8815912139,DreamLeague S29,Tundra Esports,Xtreme Gaming,Muerta,Storm Spirit,Doom,Hoodwink,Lich,Luna,Pangolier,Underlord,Rubick,Bane,-0.423,1,1712,1678
+426558,8815801127,DreamLeague S29,PlayTime,Xtreme Gaming,Necrophos,Ember Spirit,Brewmaster,Hoodwink,Enchantress,Terrorblade,Snapfire,Axe,Rubick,Phoenix,15.33,1,1564,1678
+426529,8817062805,DreamLeague S29,Team Falcons,Tundra Esports,Windranger,Monkey King,Tidehunter,Lion,Lich,Phantom Assassin,Puck,Doom,Rubick,Silencer,-20.548,1,1751,1712
+426529,8817145578,DreamLeague S29,Tundra Esports,Team Falcons,Windranger,Tinker,Sand King,Dark Willow,Ancient Apparition,Lifestealer,Slardar,Timbersaw,Lion,Lich,4.041,0,1712,1751
+426531,8817248835,DreamLeague S29,Team Liquid,PARIVISION,Windranger,Storm Spirit,Tidehunter,Clockwerk,Winter Wyvern,Kez,Leshrac,Beastmaster,Nyx Assassin,Witch Doctor,-4.754,0,1716,1785
+426531,8817364827,DreamLeague S29,PARIVISION,Team Liquid,Necrophos,Kunkka,Timbersaw,Nyx Assassin,Techies,Kez,Puck,Night Stalker,Rubick,Lich,-18.471,0,1785,1716
+426531,8817480844,DreamLeague S29,PARIVISION,Team Liquid,Terrorblade,Pangolier,Timbersaw,Keeper of the Light,Grimstroke,Shadow Fiend,Kez,Underlord,Rubick,Bane,-17.634,1,1785,1716
+426530,8817309538,DreamLeague S29,Team Spirit,BetBoom Team,Drow Ranger,Storm Spirit,Pangolier,Windranger,Treant Protector,Monkey King,Ember Spirit,Axe,Rubick,Lich,-0.354,1,1713,1741
+426530,8817437213,DreamLeague S29,Team Spirit,BetBoom Team,Shadow Fiend,Queen of Pain,Pangolier,Techies,Treant Protector,Monkey King,Void Spirit,Largo,Windranger,Lich,24.607,1,1713,1741
+426532,8817588541,DreamLeague S29,Natus Vincere,Aurora,Templar Assassin,Night Stalker,Axe,Snapfire,Silencer,Ursa,Puck,Phoenix,Lion,Warlock,6.504,1,1678,1765
+426532,8817670980,DreamLeague S29,Aurora,Natus Vincere,Ursa,Puck,Dawnbreaker,Hoodwink,Phoenix,Faceless Void,Void Spirit,Magnus,Snapfire,Lion,-2.263,1,1765,1678
+426532,8817760291,DreamLeague S29,Aurora,Natus Vincere,Tiny,Storm Spirit,Dawnbreaker,Hoodwink,Venomancer,Monkey King,Pangolier,Timbersaw,Lion,Phoenix,-8.371,1,1765,1678
+426533,8819659855,DreamLeague S29,Team Falcons,PARIVISION,Tiny,Huskar,Timbersaw,Lion,Chen,Viper,Death Prophet,Dawnbreaker,Keeper of the Light,Clockwerk,43.978,1,1751,1785
+426533,8819762321,DreamLeague S29,PARIVISION,Team Falcons,Tiny,Viper,Timbersaw,Keeper of the Light,Witch Doctor,Lone Druid,Slardar,Mars,Ringmaster,Silencer,-8.693,1,1785,1751
+426533,8819831686,DreamLeague S29,Team Falcons,PARIVISION,Luna,Monkey King,Doom,Hoodwink,Lich,Tiny,Sniper,Timbersaw,Rubick,Witch Doctor,-5.562,0,1751,1785
+426534,8819933287,DreamLeague S29,Aurora,Team Spirit,Lifestealer,Windranger,Doom,Techies,Lich,Shadow Fiend,Kunkka,Snapfire,Rubick,Treant Protector,10.936,0,1765,1713
+426534,8820011939,DreamLeague S29,Team Spirit,Aurora,Nature's Prophet,Storm Spirit,Mars,Hoodwink,Treant Protector,Doom,Ember Spirit,Axe,Lion,Phoenix,0.285,0,1713,1765
+426534,8820090629,DreamLeague S29,Team Spirit,Aurora,Alchemist,Invoker,Primal Beast,Ringmaster,Hoodwink,Windranger,Storm Spirit,Dawnbreaker,Clockwerk,Phoenix,-10.464,1,1713,1765
+426535,8822238357,DreamLeague S29,Team Spirit,PARIVISION,Faceless Void,Snapfire,Doom,Tusk,Hoodwink,Kez,Invoker,Dawnbreaker,Lion,Lich,28.493,1,1713,1785
+426535,8822330030,DreamLeague S29,PARIVISION,Team Spirit,Kez,Viper,Beastmaster,Keeper of the Light,Silencer,Alchemist,Storm Spirit,Largo,Clockwerk,Ringmaster,-39.31,1,1785,1713
+426535,8822412074,DreamLeague S29,PARIVISION,Team Spirit,Kez,Pangolier,Viper,Marci,Winter Wyvern,Doom,Sniper,Slardar,Batrider,Lich,25.466,1,1785,1713
+426537,8818801707,DreamLeague S29,Team Liquid,Xtreme Gaming,Tiny,Ember Spirit,Slardar,Hoodwink,Lich,Drow Ranger,Beastmaster,Dawnbreaker,Rubick,Phoenix,-8.948,0,1716,1678
+426537,8818882603,DreamLeague S29,Xtreme Gaming,Team Liquid,Faceless Void,Beastmaster,Dawnbreaker,Rubick,Enchantress,Tiny,Pangolier,Tidehunter,Keeper of the Light,Phoenix,-2.785,0,1678,1716
+426537,8818947976,DreamLeague S29,Xtreme Gaming,Team Liquid,Drow Ranger,Leshrac,Centaur Warrunner,Nyx Assassin,Lich,Windranger,Puck,Doom,Techies,Elder Titan,-9.437,1,1678,1716
+426538,8818469042,DreamLeague S29,Vici Gaming,BetBoom Team,Lone Druid,Death Prophet,Doom,Nyx Assassin,Lich,Drow Ranger,Storm Spirit,Dawnbreaker,Hoodwink,Clockwerk,21.954,0,1535,1741
+426538,8818592824,DreamLeague S29,BetBoom Team,Vici Gaming,Muerta,Storm Spirit,Dawnbreaker,Hoodwink,Tusk,Tiny,Queen of Pain,Pangolier,Windranger,Lich,-28.12,0,1741,1535
+426538,8818701153,DreamLeague S29,Vici Gaming,BetBoom Team,Terrorblade,Zeus,Timbersaw,Windranger,Lich,Monkey King,Snapfire,Brewmaster,Rubick,Bane,-18.667,0,1535,1741
+426539,8819416362,DreamLeague S29,Natus Vincere,PlayTime,Muerta,Invoker,Axe,Rubick,Venomancer,Necrophos,Pangolier,Largo,Tusk,Hoodwink,-10.699,1,1678,1564
+426539,8819488294,DreamLeague S29,PlayTime,Natus Vincere,Shadow Fiend,Slardar,Dark Seer,Undying,Hoodwink,Terrorblade,Kez,Underlord,Rubick,Shadow Demon,-18.443,1,1564,1678
+426539,8819559937,DreamLeague S29,PlayTime,Natus Vincere,Shadow Fiend,Pangolier,Enigma,Hoodwink,Techies,Windranger,Kez,Underlord,Shadow Demon,Venomancer,14.181,1,1564,1678
+426540,8820614299,DreamLeague S29,Xtreme Gaming,Tundra Esports,Terrorblade,Ember Spirit,Beastmaster,Keeper of the Light,Lich,Kez,Storm Spirit,Timbersaw,Hoodwink,Phoenix,-26.052,0,1678,1712
+426540,8820696424,DreamLeague S29,Tundra Esports,Xtreme Gaming,Muerta,Tiny,Necrophos,Hoodwink,Silencer,Nature's Prophet,Storm Spirit,Timbersaw,Lion,Phoenix,41.038,0,1712,1678
+426540,8820791846,DreamLeague S29,Xtreme Gaming,Tundra Esports,Terrorblade,Pangolier,Axe,Lion,Phoenix,Doom,Puck,Necrophos,Hoodwink,Lich,-7.232,0,1678,1712
+426541,8820939983,DreamLeague S29,PlayTime,BetBoom Team,Tiny,Pangolier,Dawnbreaker,Hoodwink,Phoenix,Alchemist,Snapfire,Beastmaster,Keeper of the Light,Bane,-6.733,0,1564,1741
+426541,8821039753,DreamLeague S29,PlayTime,BetBoom Team,Monkey King,Kunkka,Underlord,Hoodwink,Enchantress,Tiny,Storm Spirit,Beastmaster,Keeper of the Light,Bane,5.536,1,1564,1741
+426541,8821169334,DreamLeague S29,PlayTime,BetBoom Team,Necrophos,Storm Spirit,Lycan,Windranger,Batrider,Monkey King,Huskar,Underlord,Rubick,Oracle,-3.088,1,1564,1741
+426542,8821255705,DreamLeague S29,Aurora,Tundra Esports,Windranger,Snapfire,Timbersaw,Hoodwink,Bane,Ursa,Pangolier,Largo,Dark Willow,Lich,-26.131,1,1765,1712
+426542,8821342421,DreamLeague S29,Tundra Esports,Aurora,Shadow Fiend,Snapfire,Lycan,Clockwerk,Lich,Tiny,Queen of Pain,Timbersaw,Lion,Silencer,-1.537,0,1712,1765
+426543,8821954344,DreamLeague S29,PlayTime,Team Falcons,Shadow Fiend,Slardar,Largo,Clockwerk,Hoodwink,Lifestealer,Pangolier,Doom,Rubick,Lich,28.609,0,1564,1751
+426543,8822088303,DreamLeague S29,PlayTime,Team Falcons,Shadow Fiend,Ember Spirit,Viper,Undying,Largo,Tiny,Puck,Tidehunter,Snapfire,Lich,35.032,0,1564,1751
+426544,8822520406,DreamLeague S29,Aurora,Team Falcons,Lone Druid,Monkey King,Slardar,Bane,Phoenix,Windranger,Pangolier,Timbersaw,Tiny,Lich,-6.32,1,1765,1751
+426544,8822593932,DreamLeague S29,Team Falcons,Aurora,Lifestealer,Death Prophet,Tidehunter,Clockwerk,Lich,Ursa,Snapfire,Axe,Bane,Phoenix,31.189,0,1751,1765
+426545,8823502263,DreamLeague S29,Aurora,Team Spirit,Faceless Void,Queen of Pain,Doom,Lion,Warlock,Alchemist,Void Spirit,Primal Beast,Techies,Phoenix,21.103,1,1765,1713
+426545,8823581121,DreamLeague S29,Team Spirit,Aurora,Faceless Void,Invoker,Legion Commander,Marci,Rubick,Naga Siren,Void Spirit,Timbersaw,Lion,Enchantress,-10.353,0,1713,1765
+426546,8823789680,DreamLeague S29,PARIVISION,Aurora,Shadow Fiend,Pangolier,Slardar,Lion,Witch Doctor,Tiny,Puck,Timbersaw,Bane,Phoenix,20.07,1,1785,1765
+426546,8823904596,DreamLeague S29,PARIVISION,Aurora,Shadow Fiend,Ember Spirit,Slardar,Lion,Silencer,Tiny,Queen of Pain,Timbersaw,Bane,Phoenix,47.92,0,1785,1765
+426546,8824011004,DreamLeague S29,PARIVISION,Aurora,Muerta,Pangolier,Dawnbreaker,Io,Witch Doctor,Tiny,Puck,Largo,Bane,Phoenix,-4.164,1,1785,1765
+426546,8824123966,DreamLeague S29,PARIVISION,Aurora,Faceless Void,Void Spirit,Axe,Lion,Chen,Alchemist,Puck,Largo,Hoodwink,Enchantress,63.259,0,1785,1765
+426546,8824218541,DreamLeague S29,PARIVISION,Aurora,Gyrocopter,Pangolier,Axe,Io,Bane,Necrophos,Puck,Dawnbreaker,Hoodwink,Phoenix,1.864,1,1785,1765
+426632,8828731237,BLAST Slam 7,PARIVISION,LGD Gaming,Muerta,Monkey King,Axe,Keeper of the Light,Clockwerk,Necrophos,Kez,Enigma,Hoodwink,Bane,-18.477,0,1785,1727
+426589,8826042346,BLAST Slam 7,BetBoom Team,LGD Gaming,Necrophos,Keeper of the Light,Lycan,Windranger,Tusk,Naga Siren,Kunkka,Snapfire,Hoodwink,Bane,1.09,0,1741,1727
+426606,8826468180,BLAST Slam 7,LGD Gaming,Team Falcons,Night Stalker,Zeus,Axe,Hoodwink,Bane,Tiny,Void Spirit,Doom,Lion,Chen,-24.416,0,1727,1751
+426619,8830206341,BLAST Slam 7,LGD Gaming,Team Yandex,Gyrocopter,Nature's Prophet,Snapfire,Windranger,Axe,Shadow Fiend,Viper,Beastmaster,Keeper of the Light,Winter Wyvern,21.051,1,1727,1786
+426579,8827875225,BLAST Slam 7,LGD Gaming,Team Liquid,Necrophos,Largo,Batrider,Windranger,Treant Protector,Shadow Fiend,Invoker,Axe,Hoodwink,Shadow Demon,26.358,0,1727,1716
+426631,8827289834,BLAST Slam 7,LGD Gaming,Aurora,Shadow Fiend,Beastmaster,Batrider,Windranger,Clockwerk,Alchemist,Storm Spirit,Timbersaw,Hoodwink,Venomancer,13.615,1,1727,1765
+426613,8827534616,BLAST Slam 7,Team Spirit,LGD Gaming,Juggernaut,Beastmaster,Doom,Hoodwink,Techies,Vengeful Spirit,Kez,Batrider,Windranger,Treant Protector,-22.277,0,1713,1727
+426624,8828964848,BLAST Slam 7,LGD Gaming,OG,Shadow Fiend,Kez,Axe,Lion,Treant Protector,Abaddon,Queen of Pain,Timbersaw,Spirit Breaker,Bane,-17.207,0,1727,1552
+426598,8830442388,BLAST Slam 7,LGD Gaming,Tundra Esports,Drow Ranger,Puck,Largo,Hoodwink,Treant Protector,Shadow Fiend,Pangolier,Tidehunter,Keeper of the Light,Lion,27.905,1,1727,1712
+426630,8829947467,BLAST Slam 7,LGD Gaming,Xtreme Gaming,Tiny,Huskar,Timbersaw,Techies,Bane,Lone Druid,Sniper,Axe,Hoodwink,Lich,-0.365,1,1727,1678
+426593,8827613435,BLAST Slam 7,BetBoom Team,PARIVISION,Shadow Fiend,Ember Spirit,Tidehunter,Hoodwink,Treant Protector,Kez,Pangolier,Dawnbreaker,Rubick,Witch Doctor,-4.128,0,1741,1785
+426610,8830280454,BLAST Slam 7,PARIVISION,Team Falcons,Shadow Fiend,Storm Spirit,Axe,Skywrath Mage,Witch Doctor,Vengeful Spirit,Snapfire,Mars,Clockwerk,Phoenix,10.973,1,1785,1751
+426623,8826591758,BLAST Slam 7,PARIVISION,Team Yandex,Necrophos,Storm Spirit,Timbersaw,Keeper of the Light,Clockwerk,Lone Druid,Slardar,Phoenix,Rubick,Lich,-10.5,0,1785,1786
+426583,8830022703,BLAST Slam 7,PARIVISION,Team Liquid,Kez,Viper,Beastmaster,Keeper of the Light,Lich,Drow Ranger,Storm Spirit,Doom,Io,Treant Protector,10.615,1,1785,1716
+426638,8829074990,BLAST Slam 7,PARIVISION,Aurora,Shadow Fiend,Void Spirit,Axe,Nature's Prophet,Bane,Tiny,Queen of Pain,Dawnbreaker,Clockwerk,Venomancer,4.778,1,1785,1765
+426617,8829882210,BLAST Slam 7,PARIVISION,Team Spirit,Shadow Fiend,Storm Spirit,Axe,Skywrath Mage,Treant Protector,Drow Ranger,Primal Beast,Batrider,Lion,Clockwerk,11.671,0,1785,1713
+426628,8825996999,BLAST Slam 7,PARIVISION,OG,Terrorblade,Pangolier,Beastmaster,Rubick,Oracle,Windranger,Snapfire,Phoenix,Clockwerk,Enchantress,-21.891,1,1785,1552
+426602,8827394170,BLAST Slam 7,PARIVISION,Tundra Esports,Faceless Void,Viper,Pangolier,Marci,Techies,Windranger,Snapfire,Lycan,Keeper of the Light,Tusk,20.612,1,1785,1712
+426637,8826258112,BLAST Slam 7,PARIVISION,Xtreme Gaming,Juggernaut,Viper,Slardar,Io,Treant Protector,Muerta,Snapfire,Mars,Keeper of the Light,Elder Titan,-34.005,1,1785,1678
+426585,8830011623,BLAST Slam 7,Team Falcons,BetBoom Team,Windranger,Pangolier,Viper,Lion,Chen,Kez,Puck,Centaur Warrunner,Mirana,Bane,27.853,0,1751,1741
+426587,8828993295,BLAST Slam 7,Team Yandex,BetBoom Team,Tiny,Pangolier,Phoenix,Hoodwink,Chen,Windranger,Beastmaster,Timbersaw,Mirana,Bane,-4.616,0,1786,1741
+426573,8827398120,BLAST Slam 7,Team Liquid,BetBoom Team,Tiny,Storm Spirit,Night Stalker,Io,Silencer,Alchemist,Snapfire,Lycan,Lion,Oracle,-17.047,1,1716,1741
+426592,8826268112,BLAST Slam 7,Aurora,BetBoom Team,Tiny,Storm Spirit,Centaur Warrunner,Hoodwink,Phoenix,Windranger,Ember Spirit,Largo,Keeper of the Light,Clockwerk,-30.964,0,1765,1741
+426586,8826691962,BLAST Slam 7,Team Spirit,BetBoom Team,Terrorblade,Queen of Pain,Largo,Ringmaster,Hoodwink,Lifestealer,Snapfire,Lycan,Keeper of the Light,Bane,16.452,0,1713,1741
+426588,8828557643,BLAST Slam 7,OG,BetBoom Team,Kez,Kunkka,Night Stalker,Hoodwink,Techies,Terrorblade,Puck,Axe,Lion,Winter Wyvern,2.758,0,1552,1741
+426584,8829839456,BLAST Slam 7,Tundra Esports,BetBoom Team,Kez,Puck,Necrophos,Dark Willow,Lich,Tiny,Ember Spirit,Largo,Keeper of the Light,Winter Wyvern,13.588,0,1712,1741
+426591,8828679235,BLAST Slam 7,BetBoom Team,Xtreme Gaming,Kez,Puck,Slardar,Rubick,Winter Wyvern,Alchemist,Void Spirit,Timbersaw,Lion,Bane,-8.238,1,1741,1678
+426604,8827784459,BLAST Slam 7,Team Yandex,Team Falcons,Kez,Zeus,Pangolier,Windranger,Lich,Tiny,Snapfire,Legion Commander,Clockwerk,Phoenix,1.883,0,1786,1751
+426575,8829839467,BLAST Slam 7,Team Falcons,Team Liquid,Tiny,Monkey King,Pangolier,Lion,Lich,Drow Ranger,Slardar,Dawnbreaker,Io,Clockwerk,-24.821,0,1751,1716
+426609,8827464470,BLAST Slam 7,Team Falcons,Aurora,Vengeful Spirit,Earthshaker,Razor,Clockwerk,Enchantress,Windranger,Void Spirit,Doom,Hoodwink,Bane,4.189,1,1751,1765
+426603,8828602222,BLAST Slam 7,Team Falcons,Team Spirit,Alchemist,Primal Beast,Razor,Clockwerk,Phoenix,Windranger,Pangolier,Death Prophet,Hoodwink,Tusk,9.651,1,1751,1713
+426605,8826168772,BLAST Slam 7,Team Falcons,OG,Necrophos,Sniper,Pangolier,Lion,Chen,Muerta,Monkey King,Timbersaw,Keeper of the Light,Bane,-42.287,1,1751,1552
+426594,8828912690,BLAST Slam 7,Tundra Esports,Team Falcons,Shadow Fiend,Storm Spirit,Centaur Warrunner,Lion,Treant Protector,Tiny,Viper,Doom,Hoodwink,Chen,-74.882,0,1712,1751
+426608,8827282767,BLAST Slam 7,Xtreme Gaming,Team Falcons,Kez,Sand King,Night Stalker,Hoodwink,Clockwerk,Alchemist,Primal Beast,Pangolier,Lion,Enchantress,14.902,0,1678,1751
+426577,8826347921,BLAST Slam 7,Team Yandex,Team Liquid,Shadow Fiend,Ember Spirit,Beastmaster,Keeper of the Light,Bane,Windranger,Puck,Doom,Techies,Lich,-9.145,1,1786,1716
+426622,8828847743,BLAST Slam 7,Team Yandex,Aurora,Luna,Night Stalker,Enigma,Nyx Assassin,Snapfire,Gyrocopter,Puck,Axe,Clockwerk,Phoenix,8.493,0,1786,1765
+426611,8826110206,BLAST Slam 7,Team Yandex,Team Spirit,Shadow Fiend,Night Stalker,Enigma,Hoodwink,Treant Protector,Lone Druid,Puck,Axe,Windranger,Phoenix,-14.05,1,1786,1713
+426618,8827351366,BLAST Slam 7,OG,Team Yandex,Tiny,Puck,Doom,Tusk,Lich,Kez,Night Stalker,Pangolier,Rubick,Techies,-13.45,0,1552,1786
+426596,8828608241,BLAST Slam 7,Team Yandex,Tundra Esports,Shadow Fiend,Storm Spirit,Undying,Keeper of the Light,Lich,Windranger,Tiny,Largo,Lion,Phoenix,-24.815,1,1786,1712
+426621,8827492535,BLAST Slam 7,Xtreme Gaming,Team Yandex,Kez,Tinker,Magnus,Lion,Phoenix,Windranger,Invoker,Slardar,Hoodwink,Lich,22.607,0,1678,1786
+426582,8828662524,BLAST Slam 7,Aurora,Team Liquid,Tiny,Puck,Dawnbreaker,Lion,Warlock,Dragon Knight,Ember Spirit,Underlord,Hoodwink,Rubick,-21.795,1,1765,1716
+426576,8829095250,BLAST Slam 7,Team Spirit,Team Liquid,Drow Ranger,Primal Beast,Batrider,Windranger,Tusk,Shadow Fiend,Puck,Axe,Techies,Omniknight,-17.362,1,1713,1716
+426578,8830529631,BLAST Slam 7,Team Liquid,OG,Drow Ranger,Necrophos,Slardar,Hoodwink,Bane,Phantom Lancer,Pangolier,Timbersaw,Lion,Chen,25.993,1,1716,1552
+426574,8826631538,BLAST Slam 7,Tundra Esports,Team Liquid,Doom,Ember Spirit,Largo,Keeper of the Light,Bane,Drow Ranger,Bristleback,Centaur Warrunner,Hoodwink,Treant Protector,38.031,1,1712,1716
+426581,8826052816,BLAST Slam 7,Xtreme Gaming,Team Liquid,Faceless Void,Snapfire,Underlord,Lion,Enchantress,Tiny,Storm Spirit,Night Stalker,Keeper of the Light,Witch Doctor,10.21,0,1678,1716
+426616,8827769920,BLAST Slam 7,Aurora,Team Spirit,Tiny,Queen of Pain,Largo,Lion,Ancient Apparition,Kez,Huskar,Omniknight,Hoodwink,Treant Protector,-7.542,1,1765,1713
+426627,8829947329,BLAST Slam 7,Aurora,OG,Phantom Lancer,Storm Spirit,Axe,Clockwerk,Phoenix,Drow Ranger,Pangolier,Doom,Lion,Treant Protector,12.609,1,1765,1552
+426601,8826099852,BLAST Slam 7,Aurora,Tundra Esports,Tiny,Snapfire,Axe,Rubick,Venomancer,Shadow Fiend,Storm Spirit,Tidehunter,Clockwerk,Bane,1.8,1,1765,1712
+426636,8830175194,BLAST Slam 7,Xtreme Gaming,Aurora,Tiny,Storm Spirit,Dawnbreaker,Keeper of the Light,Phoenix,Nature's Prophet,Ember Spirit,Axe,Clockwerk,Hoodwink,1.687,0,1678,1765
+426612,8830092075,BLAST Slam 7,Team Spirit,OG,Necrophos,Pangolier,Doom,Lion,Tusk,Vengeful Spirit,Puck,Axe,Dark Willow,Winter Wyvern,-24.478,1,1713,1552
+426595,8826341985,BLAST Slam 7,Team Spirit,Tundra Esports,Shadow Fiend,Earth Spirit,Doom,Hoodwink,Bane,Drow Ranger,Zeus,Timbersaw,Tusk,Lich,1.741,1,1713,1712
+426615,8828810013,BLAST Slam 7,Xtreme Gaming,Team Spirit,Kez,Monkey King,Beastmaster,Techies,Lich,Tiny,Pangolier,Slardar,Rubick,Grimstroke,-7.826,1,1678,1713
+426597,8827591403,BLAST Slam 7,OG,Tundra Esports,Necrophos,Storm Spirit,Beastmaster,Keeper of the Light,Silencer,Phantom Assassin,Ember Spirit,Timbersaw,Hoodwink,Bane,28.01,1,1552,1712
+426626,8826437838,BLAST Slam 7,Xtreme Gaming,OG,Tiny,Snapfire,Beastmaster,Keeper of the Light,Bane,Luna,Pangolier,Dawnbreaker,Hoodwink,Enchantress,1.747,1,1678,1552
+426600,8827888041,BLAST Slam 7,Xtreme Gaming,Tundra Esports,Nature's Prophet,Storm Spirit,Tidehunter,Rubick,Bane,Doom,Ember Spirit,Beastmaster,Keeper of the Light,Lich,10.613,0,1678,1712
+426639,8831470213,BLAST Slam 7,Team Spirit,OG,Tiny,Queen of Pain,Largo,Clockwerk,Hoodwink,Windranger,Storm Spirit,Doom,Rubick,Treant Protector,1.801,1,1713,1552
+426639,8831571711,BLAST Slam 7,OG,Team Spirit,Kez,Timbersaw,Lycan,Tusk,Bane,Drow Ranger,Ember Spirit,Tidehunter,Ringmaster,Treant Protector,-3.443,0,1552,1713
+426640,8831470350,BLAST Slam 7,Aurora,Tundra Esports,Windranger,Pangolier,Timbersaw,Nyx Assassin,Hoodwink,Ursa,Ember Spirit,Largo,Keeper of the Light,Lich,-2.32,0,1765,1712
+426640,8831571549,BLAST Slam 7,Aurora,Tundra Esports,Alchemist,Queen of Pain,Dawnbreaker,Clockwerk,Lion,Dragon Knight,Storm Spirit,Beastmaster,Hoodwink,Phoenix,8.711,1,1765,1712
+426640,8831674830,BLAST Slam 7,Aurora,Tundra Esports,Shadow Fiend,Windranger,Axe,Clockwerk,Hoodwink,Necrophos,Monkey King,Brewmaster,Lion,Phoenix,4.754,1,1765,1712
+426641,8831663527,BLAST Slam 7,Team Spirit,Team Yandex,Shadow Fiend,Ember Spirit,Largo,Lion,Tusk,Templar Assassin,Invoker,Underlord,Rubick,Clockwerk,-0.482,0,1713,1786
+426641,8831810450,BLAST Slam 7,Team Yandex,Team Spirit,Lone Druid,Nature's Prophet,Axe,Rubick,Bane,Alchemist,Viper,Pangolier,Techies,Hoodwink,5.041,1,1786,1713
+426642,8831817474,BLAST Slam 7,Team Liquid,Aurora,Lifestealer,Pangolier,Dawnbreaker,Lion,Silencer,Windranger,Puck,Axe,Hoodwink,Phoenix,12.285,0,1716,1765
+426642,8831927547,BLAST Slam 7,Aurora,Team Liquid,Phantom Lancer,Windranger,Axe,Lion,Winter Wyvern,Drow Ranger,Void Spirit,Slardar,Techies,Treant Protector,5.183,1,1765,1716
+426644,8837869969,BLAST Slam 7,Aurora,Team Yandex,Terrorblade,Queen of Pain,Axe,Hoodwink,Enchantress,Templar Assassin,Ember Spirit,Slardar,Snapfire,Clockwerk,16.969,0,1765,1786
+426644,8837957019,BLAST Slam 7,Team Yandex,Aurora,Tiny,Invoker,Timbersaw,Snapfire,Winter Wyvern,Ursa,Queen of Pain,Axe,Lion,Enchantress,16.076,1,1786,1765
+426645,8838056564,BLAST Slam 7,Team Falcons,Team Liquid,Alchemist,Ember Spirit,Necrophos,Lion,Phoenix,Tiny,Puck,Snapfire,Pudge,Nature's Prophet,-6.78,1,1751,1716
+426645,8838170936,BLAST Slam 7,Team Falcons,Team Liquid,Drow Ranger,Ember Spirit,Underlord,Lion,Phoenix,Tiny,Invoker,Dawnbreaker,Tusk,Hoodwink,7.672,1,1751,1716
+426646,8838303336,BLAST Slam 7,LGD Gaming,Team Yandex,Alchemist,Timbersaw,Largo,Windranger,Bane,Drow Ranger,Death Prophet,Doom,Rubick,Clockwerk,-28.298,0,1727,1786
+426646,8838396820,BLAST Slam 7,Team Yandex,LGD Gaming,Windranger,Void Spirit,Largo,Rubick,Treant Protector,Kez,Puck,Batrider,Hoodwink,Bane,1.422,0,1786,1727
+426646,8838480778,BLAST Slam 7,LGD Gaming,Team Yandex,Tiny,Puck,Snapfire,Windranger,Winter Wyvern,Kez,Slardar,Doom,Keeper of the Light,Clockwerk,-4.378,0,1727,1786
+426647,8839123109,BLAST Slam 7,Team Falcons,BetBoom Team,Drow Ranger,Slardar,Necrophos,Lion,Phoenix,Lone Druid,Puck,Undying,Shadow Demon,Treant Protector,35.498,0,1751,1741
+426647,8839193447,BLAST Slam 7,Team Falcons,BetBoom Team,Drow Ranger,Death Prophet,Tidehunter,Lion,Enchantress,Lone Druid,Puck,Undying,Mirana,Treant Protector,35.832,0,1751,1741
+426648,8840635639,BLAST Slam 7,BetBoom Team,Team Yandex,Kez,Ember Spirit,Largo,Hoodwink,Treant Protector,Drow Ranger,Snapfire,Axe,Windranger,Lich,17.881,1,1741,1786
+426648,8840704374,BLAST Slam 7,Team Yandex,BetBoom Team,Nature's Prophet,Invoker,Doom,Snapfire,Treant Protector,Windranger,Storm Spirit,Undying,Lion,Clockwerk,9.538,1,1786,1741
+426648,8840821227,BLAST Slam 7,BetBoom Team,Team Yandex,Kez,Kunkka,Axe,Mirana,Winter Wyvern,Templar Assassin,Invoker,Enigma,Snapfire,Treant Protector,2.291,0,1741,1786
+426649,8839494962,BLAST Slam 7,Aurora,Team Falcons,Windranger,Storm Spirit,Dawnbreaker,Lion,Warlock,Tiny,Keeper of the Light,Bristleback,Clockwerk,Bane,-21.659,0,1765,1751
+426649,8839625815,BLAST Slam 7,Team Falcons,Aurora,Chaos Knight,Ember Spirit,Razor,Hoodwink,Silencer,Windranger,Viper,Doom,Lion,Bane,28.359,0,1751,1765
+426649,8839717574,BLAST Slam 7,Aurora,Team Falcons,Windranger,Storm Spirit,Pangolier,Hoodwink,Ancient Apparition,Lifestealer,Keeper of the Light,Mars,Clockwerk,Chen,36.112,1,1765,1751
+426650,8839284303,BLAST Slam 7,Team Liquid,LGD Gaming,Lone Druid,Primal Beast,Snapfire,Clockwerk,Witch Doctor,Drow Ranger,Puck,Timbersaw,Hoodwink,Omniknight,6.738,0,1716,1727
+426650,8839366504,BLAST Slam 7,Team Liquid,LGD Gaming,Drow Ranger,Slardar,Dawnbreaker,Lion,Omniknight,Naga Siren,Puck,Dark Seer,Clockwerk,Phoenix,-5.452,0,1716,1727
+426651,8840984097,BLAST Slam 7,LGD Gaming,Aurora,Tiny,Sniper,Timbersaw,Techies,Hoodwink,Lone Druid,Ember Spirit,Underlord,Lion,Phoenix,6.094,0,1727,1765
+426651,8841114801,BLAST Slam 7,Aurora,LGD Gaming,Tiny,Storm Spirit,Largo,Rubick,Phoenix,Sven,Viper,Batrider,Grimstroke,Axe,13.253,0,1765,1727
+426651,8841231956,BLAST Slam 7,Aurora,LGD Gaming,Tiny,Windranger,Largo,Hoodwink,Ancient Apparition,Vengeful Spirit,Zeus,Beastmaster,Grimstroke,Bane,-0.391,0,1765,1727
+426652,8842052142,BLAST Slam 7,LGD Gaming,BetBoom Team,Drow Ranger,Viper,Batrider,Spirit Breaker,Winter Wyvern,Kez,Queen of Pain,Largo,Hoodwink,Lich,5.753,1,1727,1741
+426652,8842134886,BLAST Slam 7,BetBoom Team,LGD Gaming,Drow Ranger,Slardar,Enigma,Shadow Demon,Winter Wyvern,Kez,Viper,Dark Seer,Spirit Breaker,Nature's Prophet,-10.883,1,1741,1727
+426652,8842245726,BLAST Slam 7,BetBoom Team,LGD Gaming,Terrorblade,Slardar,Largo,Keeper of the Light,Treant Protector,Kez,Puck,Timbersaw,Shadow Demon,Clockwerk,9.946,0,1741,1727
+426653,8842468101,BLAST Slam 7,Team Yandex,LGD Gaming,Nature's Prophet,Monkey King,Lycan,Keeper of the Light,Treant Protector,Drow Ranger,Largo,Tidehunter,Hoodwink,Bane,-10.444,1,1786,1727
+426653,8842596730,BLAST Slam 7,LGD Gaming,Team Yandex,Shadow Fiend,Slardar,Timbersaw,Shadow Shaman,Clockwerk,Templar Assassin,Invoker,Doom,Rubick,Treant Protector,-7.023,0,1727,1786
+426653,8842722527,BLAST Slam 7,Team Yandex,LGD Gaming,Shadow Fiend,Death Prophet,Undying,Keeper of the Light,Bane,Naga Siren,Storm Spirit,Dark Seer,Spirit Breaker,Treant Protector,-6.769,0,1786,1727
+426653,8842845018,BLAST Slam 7,Team Yandex,LGD Gaming,Shadow Fiend,Storm Spirit,Necrophos,Nature's Prophet,Clockwerk,Naga Siren,Queen of Pain,Timbersaw,Hoodwink,Bane,11.862,1,1786,1727

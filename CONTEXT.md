@@ -1,81 +1,146 @@
-# Project Context
+# Dota 2 Match Predictor — Project Context
 
 ## Goal
-Build a model to predict the outcome of pro Dota 2 matches at the moment drafts are finished (TI 2026 closed qualifiers as starting dataset).
+Predict Dota 2 professional match outcomes using two feature families:
+1. **Draft synergy** — Stratz `heroStats.matchUp` pairwise scores
+2. **Team power rankings** — Liquipedia Glicko-2 weekly points
 
-## Current State
-- `match_scrape.py` — working Playwright-based scraper targeting dltv.org
-- `match_data.csv` — output file (one row per game)
-- Test mode (default): scrapes 3 series from Europe qualifier only
-- Full mode: `python match_scrape.py --all` → all 5 regions
+---
 
-## CSV Schema
-`dltv_series_id, dota_match_id, region, team_radiant, team_dire, radiant_pick_1..5, dire_pick_1..5, stratz_radiant_win_prob, stratz_synergy_score, radiant_win, stratz_unsupported`
+## Datasets
 
-`radiant_win`: 1 if radiant won, 0 if dire won (the ML target label) — placed next to predictions for easy comparison
+| File | Games | Description |
+|---|---|---|
+| `match_data_tier2_pro.csv` | 269 | TI 2026 + EWC 2026 Closed Qualifiers |
+| `match_data_tier1_pro.csv` | 406 | PGL Wallachia S8, DreamLeague S29, BLAST Slam 7 |
+| `match_data_tier1_pro_with_ratings.csv` | 365 | Tier 1 + Liquipedia Glicko-2 ratings joined |
+| `team_ratings.csv` | 20 teams | Rank, team name, points, region (Jun 21 snapshot) |
 
-## Scraper Technical Notes
-- Site is JS-rendered; headless Chromium via Playwright required
-- Hero names come from `data-tippy-content` attributes on `.pick` divs (NOT img alt text)
-- Map container: `.map__finished-v2`
-- Match ID: `.map__finished-v2__head small`
-- Team names: `.team__title-name .name`
-- Side: `.team__title-name .side.radiant` / `.side.dire`
-- Hero picks: `.map__finished-v2__pick .heroes .pick[data-tippy-content]`
+Tournament start dates (from Stratz match timestamps):
+- PGL Wallachia S8: 2026-04-18
+- DreamLeague S29: 2026-05-13
+- BLAST Slam 7: 2026-05-26
 
-## Target Events (TI 2026 Closed Qualifiers)
-| Region | URL |
-|--------|-----|
-| Europe | /the-international-2026-europe-closed-qualifier |
-| Southeast Asia | /the-international-2026-southeast-asia-closed-qualifier |
-| North America | /the-international-2026-north-america-closed-qualifier |
-| South America | /the-international-2026-south-america-closed-qualifier |
-| China | /the-international-2026-china-closed-qualifier |
+---
 
-## Scrape Status (as of 2026-06-22)
-- 124 games collected across Europe, SEA, SA, China
-- North America: 0 games (qualifier hasn't started)
-- Europe/SEA/SA: partially complete — later bracket rounds still TBD/live
-- Re-run `python match_scrape.py --all` once qualifiers finish to fill in remaining games
+## Scripts
 
-## Planned Next Steps
-1. Re-scrape when all qualifiers finish (especially NA + later EU/SEA/SA rounds)
-2. EDA: hero pick frequencies, radiant/dire win rate, dataset size check
-3. Feature engineering: one-hot encode picks (two 130-dim vectors per game) + side
-4. Baseline model: logistic regression (use stratz_synergy_score + stratz_radiant_win_prob as features)
-5. Improve: XGBoost/LightGBM for hero interaction effects
-6. Expand dataset to more tournaments for better generalization
+| Script | Purpose |
+|---|---|
+| `match_scrape.py` | DLTV scraper; Stratz fallback for empty picks |
+| `stratz_picks.py` | Stratz match picks helper (used as fallback) |
+| `stratz_matchup.py` | Computes TeamTrueSynergy score per game; backfills empty picks |
+| `synergy_model.py` | Logistic regression: synergy -> P(radiant_win) |
+| `scrape_rankings.py` | Fetches Liquipedia Glicko-2 ratings; joins onto tier 1 CSV |
+| `ratings_model.py` | Rating disparity contribution; combined model; BLAST Slam 7 section |
+| `blast7_analysis.py` | Deep diagnostics on BLAST Slam 7 (calibration, quintiles, marginals) |
+| `historical_ratings_model.py` | Per-tournament models using pre-tournament weekly rating snapshots |
+| `blast7_table.py` | BLAST Slam 7 points-diff to win% table; selective synergy threshold analysis |
 
-## Stratz Features — Status
-API token stored in `.env` (expires 2027-06-18, default tier: ~2000 calls/hour)
+---
 
-### stratz_radiant_win_prob (87/124 games)
-- Script: `stratz_synergy.py` — fetches real match player data from Stratz, calls `plus { draft }`,
-  computes weighted average of 41-bucket `winValues` weighted by `durationValues`.
-- **Blocked on Kez (heroId=145) and Largo (heroId=155)**: `plus { draft }` returns
-  "A Player's HeroId Value is an unsupported value" for these two newest heroes (36 games affected).
-- `draftMissingLetter` API endpoint returns "Error executing document" for all parameter variants;
-  root cause unclear (possible server-side limitation for programmatic tokens).
-- The ROSH website's +2.9/−2.9 scores do NOT use `plus { draft }` — they compute client-side
-  from pre-fetched `heroStats.matchUp` pairwise data. `plus { draft }` is a separate simulation model.
+## Feature Engineering
 
-### stratz_synergy_score (123/124 games)
-- Script: `stratz_matchup.py` — fetches `heroStats.matchUp(take=160, matchLimit=0)` for all heroes
-  in 2 API calls total, then computes draft advantage locally.
-- Formula: sum of pairwise within-team `synergy_with` + cross-team `synergy_vs` for radiant,
-  minus the same for dire. Mirrors the ROSH website's TeamTrueSynergy calculation.
-- Works for ALL heroes including Kez and Largo. 1 game missing (empty picks, bad DLTV row).
+### Draft Synergy (TeamTrueSynergy)
+- Fetched via Stratz GraphQL `heroStats.matchUp(take=160, matchLimit=0)`
+- Within-team synergy: all pairs (i < j) on same side, `synergy_with[(A,B)]`
+- Cross-team synergy: all 25 pairs across sides, `synergy_vs[(A,B)]` both directions
+- Score = radiant_synergy - dire_synergy
 
-### Key schema facts
-- Map container: `.map__finished-v2` | Match ID: `.map__finished-v2__head small`
-- Hero names: `data-tippy-content` on `.pick` divs (NOT img alt text)
-- `PlusDraftPlayerRequestType` fields: slot (0-9; dire raw 128-132 → subtract 123),
-  heroId, steamAccountId, position (POSITION_1..5), rank (0=unknown)
-- `gameVersionId=182` is currently the latest patch
-- Dire player slots in raw match data: 128–132 (remap to 5–9 for the API)
-- PlusQuery fields: draft, draftMissingLetter (returns PlusLetterType enum: A/B/C/D/F/S),
-  playerMatchHistory, playerHeroHighlight, teamHeroStatus
+### Team Power Ratings
+- Source: Liquipedia Portal:Rankings (Glicko-2 system), fetched via MediaWiki API
+  - URL: `https://liquipedia.net/dota2/api.php?action=parse&oldid=2377167&prop=text&format=json`
+  - User-Agent required; gzip decompression
+- Weekly snapshots available: May 24, May 31, Jun 07, Jun 14, Jun 21 (2026)
+- Chart JSON embedded in `<template class="navigation-not-searchable charts-chart">` elements
+- 20 teams tracked; Team Yandex chart absent (appeared at rank 1 only in Jun 21 update) -- proxied at 1786 pts constant
+- Team Liquid only has data from Jun 07 onward
 
-## Key Risks
-- Dataset size: 124 games so far, target ~200+ once all qualifiers finish; likely need more tournaments
-- Patch sensitivity: hero strength shifts each patch; consider recency weighting
+### Temporal Validity of Snapshots
+| Tournament | Rating snapshot used | Status |
+|---|---|---|
+| PGL Wallachia S8 | May 24 (earliest available) | Post-tournament -- ratings reflect results |
+| DreamLeague S29 | May 24 (earliest available) | Mid-tournament -- 11 days in |
+| BLAST Slam 7 | May 24 (2 days before start) | Pre-tournament -- temporally valid |
+
+---
+
+## Model Results
+
+### Synergy-only logistic regression
+| Dataset | CV Accuracy | Top-quintile accuracy |
+|---|---|---|
+| Tier 2 (qualifiers) | 55.2% | 64.8% |
+| Tier 1 (main events) | 50.3% | 59.8% |
+
+### Rating diff contribution (full tier 1, June 21 snapshot)
+- +100 Glicko pts => +12.3pp win probability
+- Combined (synergy + rating diff) 5-fold CV: 61.4% accuracy
+
+### Per-tournament models (pre-tournament Glicko-2 snapshot)
+| Tournament | Games | Rating diff only | Combined | +100 pts effect |
+|---|---|---|---|---|
+| PGL Wallachia S8 | 109 | 53.2% / AUC 0.591 | 46.9% (worse) | +6.7 pp |
+| DreamLeague S29 | 165 | 63.0% / AUC 0.661 | 61.8% / AUC 0.633 | +12.9 pp |
+| BLAST Slam 7 | 91 | 66.1% / AUC 0.664 | 64.0% / AUC 0.651 | +25.8 pp |
+
+Effect size scales with temporal validity: the cleaner the pre-tournament snapshot, the stronger the rating signal.
+
+### BLAST Slam 7 deep analysis (June 21 snapshot, 91 games)
+- Rating diff alone: 69.4% accuracy, AUC 0.757
+- Combined: marginal synergy contribution -0.001 acc / -0.002 AUC
+- Calibration: predicted <30% -> actual 20%; predicted >70% -> actual 83.3%
+- Strong dire (prob <35%): 73.1% correct; Strong radiant (prob >65%): 82.4% correct
+- +100 Glicko pts => +36.1pp win probability shift
+
+### BLAST Slam 7 -- points diff to win probability (pre-tournament May 24 snapshot)
+Model: P(win) = sigmoid(0.01034 * rating_diff - 0.185); baseline 45.4%
+
+| Pts diff | Win % |
+|---|---|
+| -200 | 9.5% |
+| -100 | 22.8% |
+| -50 | 33.1% |
+| 0 | 45.4% |
+| +50 | 58.2% |
+| +100 | 70.0% |
+| +200 | 86.8% |
+| +300 | 94.9% |
+
+### Selective synergy analysis (BLAST Slam 7, |synergy| > 20 threshold)
+- 26 games have |synergy| > 20; 65 games have |synergy| <= 20
+- Within strong-synergy games: adding synergy gives +3.3pp accuracy but -0.033 AUC (overfitting on 26 games)
+- Full-dataset selective strategy (use synergy only where |syn| > 20): 63.7% acc, AUC 0.672 vs 66.1% acc, AUC 0.664 for rating diff alone
+- Synergy coefficient in strong-synergy games: +0.0136 (vs rating_diff +0.0096) -- direction is correct but sample too small
+- Conclusion: ~80-130 strong-synergy games needed to reliably isolate the effect
+
+---
+
+## Key Findings
+
+1. **Rating diff dominates at tier 1.** A 100-point Glicko advantage translates to roughly 25pp win probability shift when using pre-tournament ratings (BLAST Slam 7).
+
+2. **Synergy has real but weak signal.** It works modestly at tier 2 (qualifiers) where team skill gaps are smaller. At tier 1, skill mismatch swamps draft effects. Synergy becomes noise when combined with a strong rating feature.
+
+3. **Temporal validity matters.** Using post-tournament ratings to predict that tournament's games gives AUC 0.591 (Wallachia). Using pre-tournament ratings gives AUC 0.664 (BLAST Slam 7). The same teams, the same games -- the difference is whether the feature was measured before or after the outcomes.
+
+4. **Dire-side advantage exists.** The intercept in all BLAST Slam 7 models is negative (~-0.19), implying radiant baseline win rate of ~45% in this dataset.
+
+5. **Synergy threshold idea is unconfirmed.** Restricting synergy to games where |synergy| > 20 is theoretically motivated but 26 games is insufficient to validate.
+
+---
+
+## Data Sources & APIs
+
+- **DLTV**: Match/draft scraping -- Playwright-based scraper
+- **Stratz GraphQL API**: `https://api.stratz.com/graphql` -- Bearer token in `.env` (expires 2027-06-18)
+  - `heroStats.matchUp(take=160, matchLimit=0)` -- global pairwise synergy
+  - `match(id) { players { isRadiant hero { displayName } } }` -- picks fallback
+- **Liquipedia MediaWiki API**: `https://liquipedia.net/dota2/api.php` -- requires User-Agent header
+
+## Known Issues / Caveats
+
+- Team Yandex has no chart history on Liquipedia (missing graph row); proxied at constant 1786 pts
+- Team Liquid only appears in rankings from Jun 07; BLAST Slam 7 games involving them use post-start snapshot
+- Liquipedia chart data is dynamically rendered -- cannot retrieve snapshots older than the current 5-week window (May 24-Jun 21) via page revisions
+- Wallachia/DreamLeague models use post/mid-tournament ratings -- treat with caution
