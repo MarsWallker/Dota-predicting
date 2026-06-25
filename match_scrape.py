@@ -230,7 +230,7 @@ async def main(
     new_rows: list[dict] = []
 
     async with async_playwright() as pw:
-        browser = await pw.chromium.launch(headless=True)
+        browser = await pw.chromium.launch(headless=True, executable_path="/opt/pw-browsers/chromium")
         page    = await browser.new_page()
 
         if tier1:
