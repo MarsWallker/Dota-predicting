@@ -230,7 +230,9 @@ async def main(
     new_rows: list[dict] = []
 
     async with async_playwright() as pw:
-        browser = await pw.chromium.launch(headless=True, executable_path="/opt/pw-browsers/chromium")
+        _chromium_path = "/opt/pw-browsers/chromium"
+        _launch_kwargs = {"executable_path": _chromium_path} if Path(_chromium_path).exists() else {}
+        browser = await pw.chromium.launch(headless=True, **_launch_kwargs)
         page    = await browser.new_page()
 
         if tier1:
@@ -285,6 +287,15 @@ async def main(
         writer.writerows(all_rows)
 
     print(f"\nDone. {len(new_rows)} new games added. Total: {len(all_rows)} games -> {out_path}")
+
+    if new_rows:
+        import subprocess
+        print("\nComputing Stratz synergy scores for new games...")
+        subprocess.run(
+            [sys.executable, str(Path(__file__).parent / "stratz_matchup.py"), "--file", str(out_path)],
+            cwd=Path(__file__).parent,
+            check=False,
+        )
 
 
 if __name__ == "__main__":

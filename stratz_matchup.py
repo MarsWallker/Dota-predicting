@@ -6,18 +6,19 @@ Compute a TeamTrueSynergy-style draft advantage score from heroStats.matchUp
 pairwise synergy data.  Works for every hero including new ones (Kez, Largo)
 that plus { draft } rejects.
 
-New column added:
+Columns written:
   stratz_synergy_score  -- radiant advantage (positive = radiant favoured)
-                           sum of within-team synergy + vs-enemy synergy
-                           for radiant minus the same for dire
+  radiant_winrate_diff  -- P(radiant_win) - 0.5 from logistic model (e.g. 0.06 = +6%)
+  radiant_win           -- moved after the score columns
 
-Column reorder:
-  picks | stratz_radiant_win_prob | stratz_synergy_score | radiant_win | stratz_unsupported
+Column order: ids | picks | stratz_synergy_score | radiant_winrate_diff | radiant_win
 
+By default only rows missing stratz_synergy_score are scored (append-safe).
+Pass --rescore-all to recompute scores for every row.
 Only 2 API calls total regardless of game count.
 """
 
-import csv, json, sys, time, urllib.request
+import csv, json, math, pickle, sys, time, urllib.request
 from pathlib import Path
 from stratz_picks import fetch_match_picks
 
@@ -26,8 +27,26 @@ ENDPOINT = "https://api.stratz.com/graphql"
 DELAY    = 3.5
 
 # Accept --file path/to/csv  (default: match_data_tier2_pro.csv)
-_file_arg = next((sys.argv[i+1] for i, a in enumerate(sys.argv) if a == "--file" and i+1 < len(sys.argv)), None)
-CSV_PATH  = Path(_file_arg) if _file_arg else Path("match_data_tier2_pro.csv")
+_file_arg   = next((sys.argv[i+1] for i, a in enumerate(sys.argv) if a == "--file" and i+1 < len(sys.argv)), None)
+CSV_PATH    = Path(_file_arg) if _file_arg else Path("match_data_tier2_pro.csv")
+RESCORE_ALL = "--rescore-all" in sys.argv
+
+# Load logistic model for score → winrate-diff conversion
+_model_path = CSV_PATH.with_name(CSV_PATH.stem.replace("match_data", "synergy_model") + ".pkl")
+_lr_model   = None
+if _model_path.exists():
+    with _model_path.open("rb") as _f:
+        _lr_model = pickle.load(_f)
+    print(f"Loaded model from {_model_path}")
+else:
+    print(f"No model found at {_model_path} — winrate_diff will be left blank until synergy_model.py is run")
+
+
+def score_to_winrate_diff(score: float) -> float | None:
+    if _lr_model is None:
+        return None
+    p = 1.0 / (1.0 + math.exp(-(_lr_model.coef_[0][0] * score + _lr_model.intercept_[0])))
+    return round(p - 0.5, 4)
 
 
 def gql(query: str, variables: dict | None = None) -> dict | None:
@@ -178,28 +197,43 @@ def compute_synergy(r_names: list[str], d_names: list[str]) -> float | None:
 
 # ── 4. Apply to all rows ──────────────────────────────────────────────────────
 
-print("\nStep 3: computing synergy scores for all games...")
+print("\nStep 3: computing synergy scores...")
 rows = rows_raw  # already loaded (and backfilled) above
-total = len(rows)
+total      = len(rows)
 null_count = 0
+new_scored = 0
+skipped    = 0
 
 for row in rows:
+    existing_score = row.get("stratz_synergy_score", "").strip()
+
+    if existing_score and not RESCORE_ALL:
+        # Already scored — ensure winrate_diff is populated
+        try:
+            row["radiant_winrate_diff"] = score_to_winrate_diff(float(existing_score)) or ""
+        except (ValueError, TypeError):
+            row["radiant_winrate_diff"] = row.get("radiant_winrate_diff", "")
+        skipped += 1
+        continue
+
     r_names = [row.get(c, "") for c in PICK_COLS_R]
     d_names = [row.get(c, "") for c in PICK_COLS_D]
-    score = compute_synergy(r_names, d_names)
-    row["stratz_synergy_score"] = "" if score is None else score
-    if score is None:
+    score   = compute_synergy(r_names, d_names)
+    row["stratz_synergy_score"]  = "" if score is None else score
+    row["radiant_winrate_diff"]  = "" if score is None else (score_to_winrate_diff(score) or "")
+    if score is not None:
+        new_scored += 1
+    else:
         null_count += 1
 
-scored = total - null_count
-print(f"  {scored}/{total} games scored  ({null_count} missing)")
+print(f"  {new_scored} new games scored, {skipped} skipped (already had score), {null_count} missing picks")
 
 
 # ── 5. Write CSV with new column order ────────────────────────────────────────
 
 ID_COLS    = ["dltv_series_id", "dota_match_id", "region", "team_radiant", "team_dire"]
 PICK_COLS  = PICK_COLS_R + PICK_COLS_D
-PRED_COLS  = ["stratz_synergy_score", "radiant_win"]
+PRED_COLS  = ["stratz_synergy_score", "radiant_winrate_diff", "radiant_win"]
 FIELDNAMES = ID_COLS + PICK_COLS + PRED_COLS
 
 with CSV_PATH.open("w", newline="", encoding="utf-8") as f:
